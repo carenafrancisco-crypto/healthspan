@@ -1,0 +1,36 @@
+name: Research checks
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'research/**'
+      - '.github/workflows/research-checks.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  research-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify catalog and research tools
+        run: |
+          node --version
+          node research/tools/check_catalog.mjs
+          node research/tools/test_demography.mjs
+          node research/tools/test_life2024.mjs
+          node research/tools/test_ingestion.mjs
+  metadata-api-smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Read two bibliographic records at most
+        run: |
+          node research/tools/search_europepmc.mjs Q-MORTALITY 2024-01-01 2024-12-31 "$RUNNER_TEMP/healthspan-smoke.json" 2
+          node --input-type=module -e 'import {readFileSync} from "node:fs"; const x=JSON.parse(readFileSync(process.env.RUNNER_TEMP+"/healthspan-smoke.json","utf8")); if(x.hit_count<1) throw Error("Unexpected empty result"); console.log({hit_count:x.hit_count,pages:x.pages,truncated:x.truncated,pending:x.pending.length,duplicates:x.duplicates.length});'
