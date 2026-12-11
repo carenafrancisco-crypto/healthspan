@@ -19,3 +19,6 @@ Separar factores protectores, perjudiciales, neutros, no medidos e interacciones
 
 ## Escenarios y optimización
 Comparar rutina actual y cambios factibles, riesgos absolutos y tiempo invertido. Dosis-respuesta, rendimientos decrecientes, solapamiento, adherencia, recuperación, contraindicaciones y preferencias. Optimización multiobjetivo (frontera de Pareto) es una propuesta posterior, no requisito de primera versión. Cuando falten datos: no estimable; nunca reemplazar con cero ni inventar coeficientes.
+
+## Precisiones de auditoría
+Aplicar el contrato de ESPECIFICACION y protocolo VALIDACION. Pronóstico, contraste predictivo y efecto causal son distintos. MPoRT original predice a 5 años; estudiar por separado su método de esperanza de vida antes de extrapolar. No combinar modelos ni recalibrar con tabla local sin método probado. Supervivencia restringida a horizonte no equivale a esperanza total. Autonomía y cognición con muerte competitiva requieren distinguir probabilidad conjunta de condicional. Reutilización de modelos: REUTILIZACION.

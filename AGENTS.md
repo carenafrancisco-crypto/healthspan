@@ -7,3 +7,5 @@ Leer README y docs/DECISIONES.md antes de trabajar. Registrar propuestas, cambio
 - No subir datos de pacientes, secretos ni información privada al repositorio público.
 - Español argentino claro; interfaz distintiva, sobria, apta para celular y escritorio. Evitar estética genérica de IA.
 - Coordinar con otros agentes mediante documentación y commits trazables; no sobrescribir trabajo ajeno. No cambiar licencia ni publicar servicios sin autorización.
+
+Antes de crear componentes, leer AUDITORIA, ESPECIFICACION, VALIDACION, SEGURIDAD y REUTILIZACION. Buscar alternativas existentes, revisar derechos comerciales y registrar decisión de adoptar/adaptar/referencia/descartar. No copiar código/modelos/datasets sin permisos. G0 pendiente: auditoría independiente y aprobación del dueño; no comenzar código hasta entonces. No tratar contraste de predicción como efecto causal, ni datos sintéticos como validación.

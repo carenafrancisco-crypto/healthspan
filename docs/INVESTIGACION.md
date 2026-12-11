@@ -20,3 +20,6 @@ C. Auditar modelos y seleccionar desenlaces iniciales.
 D. Prototipo navegable, sin predicciones inventadas.
 E. Motor versionado con pruebas, evaluación de privacidad, validación clínica y calibración antes de uso real.
 F. Integración clínica y módulos avanzados, previa aprobación.
+
+## Prioridad tras auditoría
+Consultar REUTILIZACION antes de crear componentes. Estudiar en profundidad Project Big Life y su cálculo de esperanza de vida, comparar Globorisk-LAC y OMS regional, investigar alternativas con derechos comerciales. Aplicar VALIDACION; MPoRT original de 5 años no autoriza pronóstico a 40 años. Revisar literatura metodológica y fuentes originales, no asumir que esta lista ya fue extraída. G0 externo pendiente.

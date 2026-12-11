@@ -17,3 +17,6 @@ Diseño editorial, clínico premium, con jerarquía y personalidad, sin exceso d
 - Biomarcadores: valor, unidad, fecha, tendencia, referencia individualizada y origen.
 - Vista pública sencilla y vista clínica con detalle y fuentes; responsive móvil primero.
 - Las maquetas usarán casos ficticios identificados y no serán fórmulas aprobadas. No implementar hasta aprobar dirección visual.
+
+## Precisiones de auditoría
+Ver ESPECIFICACION: un gráfico central, sin puntaje universal ni balance neto arbitrario. Barras cuantitativas solo con comparador y unidades comunes; de otro modo usar dirección cualitativa. Diferenciar pronóstico y efecto causal en escenarios. Permitir ocultar dimensiones sensibles. No etiquetar ocio como desperdicio. Probar comprensión y accesibilidad antes del piloto. No confundir identidad visual propuesta con aprobada.

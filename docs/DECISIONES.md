@@ -14,3 +14,6 @@
 - No se ha aprobado un score global ni un cálculo de edad biológica.
 ## Próximo trabajo
 Diseñar alternativas visuales y estudiar modelos conjuntos de mortalidad y esperanza de vida. Acordar estructura de evidencia y definir cómo mostrar incertidumbre y resultados no estimables. No hay investigación sistemática ni validación clínica completadas.
+
+## Auditoría interna — 2026-12-11
+El propietario pidió auditar antes de desarrollar, corregir documentación, aprender de estudios y proyectos similares, priorizar reutilización abierta y solicitar revisión independiente. Se incorpora AUDITORIA y documentos operativos complementarios. Pendientes: revisión externa, diseño final, alcance exacto, licencias, selección y validación de modelos, clasificación regulatoria. No se autorizó código. Propuestas de arquitectura y MVP sujetas a aprobación; ver gates en VALIDACION.

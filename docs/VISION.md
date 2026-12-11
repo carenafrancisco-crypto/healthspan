@@ -18,3 +18,6 @@ La edad deseada (p. ej. 90 o 100) es una meta modificable, no una esperanza de v
 
 ## Arquitectura conceptual
 Un motor de conocimiento, cálculo y simulación separado de las interfaces; API versionada, explorar interoperabilidad HL7 FHIR. Datos clínicos en infraestructura privada con autorización, acceso por roles, auditoría, consentimiento y evaluación legal argentina. Repositorio de diseño público. Modalidades gratuita, personal y profesional: hipótesis comerciales, no precios aprobados.
+
+## Alcance operativo
+La visión es de largo plazo. La primera demo será sintética; el alcance del MVP, la finalidad y los criterios de lanzamiento quedan sujetos a ESPECIFICACION, VALIDACION y revisión del dueño. Priorizar reutilización de experiencias y herramientas existentes (REUTILIZACION) antes de desarrollar propias. No se promete pronóstico individual completo ni fecha de muerte.

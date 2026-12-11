@@ -16,3 +16,13 @@ Un motor independiente para el público general, integración con historias clí
 - [Instrucciones para agentes](AGENTS.md)
 
 Repositorio público: nunca almacenar datos reales de pacientes, secretos ni información privada. Licencia y modelo comercial pendientes. No hay aplicación desplegada.
+
+## Auditoría previa al desarrollo (v0.2)
+- [Hallazgos](docs/AUDITORIA.md)
+- [Especificación operativa](docs/ESPECIFICACION.md)
+- [Validación y gates](docs/VALIDACION.md)
+- [Seguridad y regulación](docs/SEGURIDAD.md)
+- [Proyectos existentes y reutilización](docs/REUTILIZACION.md)
+- [Prompt de auditoría externa](docs/PROMPT_AUDITOR_EXTERNO.md)
+
+Estado: auditoría interna documentada; revisión independiente y aprobación del propietario pendientes. No iniciar implementación todavía.
