@@ -1,0 +1,218 @@
+[
+  {
+    "id": "T01",
+    "key": "mortality",
+    "title": "Mortalidad total y tablas de vida",
+    "priority": "P0",
+    "source_ids": [
+      "LIFE-2024",
+      "AUD-S01",
+      "LIFE-LI-2018",
+      "INDEC-2019",
+      "NHANES-LMF"
+    ],
+    "status": "open",
+    "next": "PICO/PECO específico, búsqueda sistemática, extracción y revisión; no inferir efecto combinado de catálogo."
+  },
+  {
+    "id": "T02",
+    "key": "cardiovascular",
+    "title": "Prevención cardiovascular",
+    "priority": "P0",
+    "source_ids": [
+      "AUD-S05",
+      "AUD-S06",
+      "AUD-S07",
+      "AUD-S08",
+      "BP-BPLTTC"
+    ],
+    "status": "open",
+    "next": "PICO/PECO específico, búsqueda sistemática, extracción y revisión; no inferir efecto combinado de catálogo."
+  },
+  {
+    "id": "T03",
+    "key": "exercise",
+    "title": "Fuerza, cardio, HIIT, rucking, NEAT, sedentarismo",
+    "priority": "P0",
+    "source_ids": [
+      "EX-GARCIA",
+      "EX-MOMMA",
+      "EX-JOINT",
+      "EX-SED-JOINT",
+      "EX-RUCK"
+    ],
+    "status": "open",
+    "next": "PICO/PECO específico, búsqueda sistemática, extracción y revisión; no inferir efecto combinado de catálogo."
+  },
+  {
+    "id": "T04",
+    "key": "autonomy",
+    "title": "Fragilidad, independencia, fuerza, movilidad",
+    "priority": "P1",
+    "source_ids": [
+      "EX-GRIP",
+      "AUD-S10",
+      "GATEWAY"
+    ],
+    "status": "open",
+    "next": "PICO/PECO específico, búsqueda sistemática, extracción y revisión; no inferir efecto combinado de catálogo."
+  },
+  {
+    "id": "T05",
+    "key": "metabolic",
+    "title": "Insulina, HbA1c, diabetes, grasa visceral, composición, lípidos, riñón",
+    "priority": "P1",
+    "source_ids": [
+      "BMI-GLOBAL",
+      "NHANES",
+      "AUD-S14"
+    ],
+    "status": "open",
+    "next": "PICO/PECO específico, búsqueda sistemática, extracción y revisión; no inferir efecto combinado de catálogo."
+  },
+  {
+    "id": "T06",
+    "key": "sleep",
+    "title": "Sueño, siesta, reposo, ritmos circadianos",
+    "priority": "P1",
+    "source_ids": [
+      "SLEEP-REG",
+      "SLEEP-DOSE"
+    ],
+    "status": "open",
+    "next": "PICO/PECO específico, búsqueda sistemática, extracción y revisión; no inferir efecto combinado de catálogo."
+  },
+  {
+    "id": "T07",
+    "key": "cognition",
+    "title": "Memoria, atención, función ejecutiva, demencia",
+    "priority": "P1",
+    "source_ids": [
+      "COG-FINGER",
+      "COG-LANCET",
+      "AUD-S13",
+      "MED-COG"
+    ],
+    "status": "open",
+    "next": "PICO/PECO específico, búsqueda sistemática, extracción y revisión; no inferir efecto combinado de catálogo."
+  },
+  {
+    "id": "T08",
+    "key": "meditation",
+    "title": "Meditación focalizada, abierta, no dual, open awareness, EEG",
+    "priority": "P2",
+    "source_ids": [
+      "MED-COG",
+      "MED-EEG"
+    ],
+    "status": "open",
+    "next": "PICO/PECO específico, búsqueda sistemática, extracción y revisión; no inferir efecto combinado de catálogo."
+  },
+  {
+    "id": "T09",
+    "key": "social",
+    "title": "Apoyo, soledad, red y calidad de vínculos",
+    "priority": "P1",
+    "source_ids": [
+      "SOC-HOLT",
+      "GATEWAY"
+    ],
+    "status": "open",
+    "next": "PICO/PECO específico, búsqueda sistemática, extracción y revisión; no inferir efecto combinado de catálogo."
+  },
+  {
+    "id": "T10",
+    "key": "immunity",
+    "title": "Respuesta inmune, inflamación, infecciones",
+    "priority": "P2",
+    "source_ids": [
+      "MED-IMM",
+      "COLD"
+    ],
+    "status": "open",
+    "next": "PICO/PECO específico, búsqueda sistemática, extracción y revisión; no inferir efecto combinado de catálogo."
+  },
+  {
+    "id": "T11",
+    "key": "endocrine",
+    "title": "Hormonas, tiroides, salud sexual, deseo y función",
+    "priority": "P2",
+    "source_ids": [
+      "SEX-ANDRO",
+      "SEX-ELSA"
+    ],
+    "status": "open",
+    "next": "PICO/PECO específico, búsqueda sistemática, extracción y revisión; no inferir efecto combinado de catálogo."
+  },
+  {
+    "id": "T12",
+    "key": "temperature",
+    "title": "Sauna, frío, recuperación e interacciones",
+    "priority": "P2",
+    "source_ids": [
+      "SAUNA",
+      "SAUNA-CRF",
+      "COLD",
+      "COLD-RT"
+    ],
+    "status": "open",
+    "next": "PICO/PECO específico, búsqueda sistemática, extracción y revisión; no inferir efecto combinado de catálogo."
+  },
+  {
+    "id": "T13",
+    "key": "nutrition",
+    "title": "Patrones dietarios, alcohol, proteína, tabaco, otros hábitos",
+    "priority": "P1",
+    "source_ids": [
+      "LIFE-LI-2018",
+      "TOB-JHA",
+      "TOB-CHO",
+      "NHANES"
+    ],
+    "status": "open",
+    "next": "PICO/PECO específico, búsqueda sistemática, extracción y revisión; no inferir efecto combinado de catálogo."
+  },
+  {
+    "id": "T14",
+    "key": "context",
+    "title": "Entorno, economía, educación, acceso, ruralidad",
+    "priority": "P1",
+    "source_ids": [
+      "AUD-S24",
+      "AUD-S26",
+      "GATEWAY",
+      "GBD-2023"
+    ],
+    "status": "open",
+    "next": "PICO/PECO específico, búsqueda sistemática, extracción y revisión; no inferir efecto combinado de catálogo."
+  },
+  {
+    "id": "T15",
+    "key": "methods",
+    "title": "Causalidad, mediación, sustitución de tiempo, validación",
+    "priority": "P0",
+    "source_ids": [
+      "AUD-S33",
+      "AUD-S34",
+      "AUD-S35",
+      "GBD-2023"
+    ],
+    "status": "open",
+    "next": "PICO/PECO específico, búsqueda sistemática, extracción y revisión; no inferir efecto combinado de catálogo."
+  },
+  {
+    "id": "T16",
+    "key": "product",
+    "title": "Experiencia de productos, licencias, arquitectura e interoperabilidad",
+    "priority": "P1",
+    "source_ids": [
+      "PRODUCT-UCONN",
+      "PRODUCT-LONGLEVITY",
+      "AUD-S20",
+      "AUD-S21",
+      "AUD-S32"
+    ],
+    "status": "open",
+    "next": "PICO/PECO específico, búsqueda sistemática, extracción y revisión; no inferir efecto combinado de catálogo."
+  }
+]

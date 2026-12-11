@@ -1,0 +1,71 @@
+[
+  {
+    "id": "IDEA-01",
+    "title": "Calibrar distribución conjunta de riesgos contra mortalidad marginal por edad/sexo",
+    "status": "hypothesis",
+    "source_ids": [
+      "LIFE-2024",
+      "INDEC-2019",
+      "AUD-S24"
+    ],
+    "next": "No basta reemplazar riesgo basal; test con distribución representativa y validación independiente.",
+    "created_on": "2026-12-11"
+  },
+  {
+    "id": "IDEA-02",
+    "title": "Visualizar dos factores que interactúan como matriz de escenarios",
+    "status": "proposal",
+    "source_ids": [
+      "EX-SED-JOINT",
+      "SAUNA-CRF",
+      "EX-CRF-BMI"
+    ],
+    "next": "Solo mismo desenlace y comparador; asociación no causal.",
+    "created_on": "2026-12-11"
+  },
+  {
+    "id": "IDEA-03",
+    "title": "Optimizar semana por sustitución explícita de tiempo",
+    "status": "proposal",
+    "source_ids": [
+      "AUD-S34",
+      "EX-SED-JOINT"
+    ],
+    "next": "No quitar sueño para ganar ejercicio sin evidencia; preferencias y restricciones.",
+    "created_on": "2026-12-11"
+  },
+  {
+    "id": "IDEA-04",
+    "title": "Modelar autonomía en tres estados con muerte absorbente",
+    "status": "hypothesis",
+    "source_ids": [
+      "AUD-S10",
+      "AUD-S19",
+      "GATEWAY"
+    ],
+    "next": "Requiere tasas de transición, recuperación y validación.",
+    "created_on": "2026-12-11"
+  },
+  {
+    "id": "IDEA-05",
+    "title": "Catálogo de efectos de intervención separado de modelos predictivos",
+    "status": "accepted_design",
+    "source_ids": [
+      "AUD-S33",
+      "BP-BPLTTC",
+      "COG-FINGER"
+    ],
+    "next": "Evitar duplicación de mediadores y uso causal de HR observacional.",
+    "created_on": "2026-12-11"
+  },
+  {
+    "id": "IDEA-06",
+    "title": "Edad objetivo y referencia poblacional siempre separadas",
+    "status": "accepted_design",
+    "source_ids": [
+      "INDEC-2019"
+    ],
+    "next": "Meta no altera estimaciones; prohibido score universal.",
+    "created_on": "2026-12-11"
+  }
+]

@@ -1,0 +1,1504 @@
+[
+  {
+    "id": "AUD-S01",
+    "title": "MPoRT original.",
+    "kind": "bibliographic_group",
+    "urls": [
+      "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1002082"
+    ],
+    "origin": "docs/AUDITORIA_EXTERNA_2026-12-11.md#12-fuentes-y-trazabilidad",
+    "note": "Manuel y colaboradores, PLOS Medicine, 2016. Artículo completo, DOI 10.1371/journal.pmed.1002082. Se revisó el texto y se identificaron suplementos de fórmula y coeficientes; no se ejecutó la ecuación ni se verificó numéricamente cada coeficiente suplementario.",
+    "status": "inherited_from_audit",
+    "rights": "see audit; verify individual artifact",
+    "reviewed_on": "2026-12-11",
+    "clinical_use": false
+  },
+  {
+    "id": "AUD-S02",
+    "title": "Big Life, algoritmos.",
+    "kind": "bibliographic_group",
+    "urls": [
+      "https://github.com/Big-Life-Lab/predictive-algorithms",
+      "https://github.com/Big-Life-Lab/predictive-algorithms/blob/master/README.md"
+    ],
+    "origin": "docs/AUDITORIA_EXTERNA_2026-12-11.md#12-fuentes-y-trazabilidad",
+    "note": "Repositorio predictive-algorithms, README y condiciones NC. Revisión de documentación y licencia declarada, con necesidad de confirmar excepciones por artefacto antes de uso comercial.",
+    "status": "inherited_from_audit",
+    "rights": "see audit; verify individual artifact",
+    "reviewed_on": "2026-12-11",
+    "clinical_use": false
+  },
+  {
+    "id": "AUD-S03",
+    "title": "Big Life, motor y esperanza de vida.",
+    "kind": "bibliographic_group",
+    "urls": [
+      "https://big-life-lab.github.io/pbl-calculator-engine-docs/",
+      "https://big-life-lab.github.io/pbl-calculator-engine-docs/calculating-life-expectancy/calculating-life-expectancy.html",
+      "https://big-life-lab.github.io/pbl-planning-tool-guide/descriptions-of-mport-versions.html"
+    ],
+    "origin": "docs/AUDITORIA_EXTERNA_2026-12-11.md#12-fuentes-y-trazabilidad",
+    "note": "Documentación del motor, método de esperanza de vida, versiones MPoRT. La documentación refiere distribución Bitbucket; licencia del motor no verificada.",
+    "status": "inherited_from_audit",
+    "rights": "see audit; verify individual artifact",
+    "reviewed_on": "2026-12-11",
+    "clinical_use": false
+  },
+  {
+    "id": "AUD-S04",
+    "title": "MPoRT 2026.",
+    "kind": "bibliographic_group",
+    "urls": [
+      "https://www.medrxiv.org/content/10.64898/2026.06.12.26355459v1.full"
+    ],
+    "origin": "docs/AUDITORIA_EXTERNA_2026-12-11.md#12-fuentes-y-trazabilidad",
+    "note": "Preprint, DOI 10.64898/2026.06.12.26355459. Localizado mediante resultados indexados; acceso íntegro fallido. No se utiliza como evidencia confirmatoria ni se declara revisión por pares.",
+    "status": "inherited_from_audit",
+    "rights": "see audit; verify individual artifact",
+    "reviewed_on": "2026-12-11",
+    "clinical_use": false
+  },
+  {
+    "id": "AUD-S05",
+    "title": "Globorisk-LAC.",
+    "kind": "bibliographic_group",
+    "urls": [
+      "https://doi.org/10.1016/j.lana.2022.100258",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9107390/"
+    ],
+    "origin": "docs/AUDITORIA_EXTERNA_2026-12-11.md#12-fuentes-y-trazabilidad",
+    "note": "Artículo, DOI 10.1016/j.lana.2022.100258, registro PMC. Información del artículo y repositorio contrastada; acceso directo a PMC intermitentemente bloqueado. El acceso a datos CC-LAC no queda concedido por la publicación.",
+    "status": "inherited_from_audit",
+    "rights": "see audit; verify individual artifact",
+    "reviewed_on": "2026-12-11",
+    "clinical_use": false
+  },
+  {
+    "id": "AUD-S06",
+    "title": "Globorisk, implementación.",
+    "kind": "bibliographic_group",
+    "urls": [
+      "https://github.com/boyercb/globorisk",
+      "https://github.com/boyercb/globorisk/blob/master/DESCRIPTION",
+      "https://github.com/boyercb/globorisk/blob/master/LICENSE",
+      "https://github.com/boyercb/globorisk/blob/master/R/globorisk.R",
+      "https://github.com/boyercb/globorisk/commit/887f1c427f4396af0fc24354f36d3c53e5ab7d04"
+    ],
+    "origin": "docs/AUDITORIA_EXTERNA_2026-12-11.md#12-fuentes-y-trazabilidad",
+    "note": "Repositorio de autor, DESCRIPTION, LICENSE, función revisada, corrección 887f1c4 del 14/10/2026. Blob de la función leído: `917734301273aeda07cb9aeaad24af42ae77dc17`. Revisión estática, sin ejecución; versión declarada 1.0.2.",
+    "status": "inherited_from_audit",
+    "rights": "see audit; verify individual artifact",
+    "reviewed_on": "2026-12-11",
+    "clinical_use": false
+  },
+  {
+    "id": "AUD-S07",
+    "title": "SCORE2-LAC.",
+    "kind": "bibliographic_group",
+    "urls": [
+      "https://doi.org/10.1093/eurheartj/ehag698",
+      "https://journals.cardiol.br/wp-content/uploads/articles_xml/0066-782x-abc-123-09-e20260711/0066-782x-abc-123-09-e20260711-en.pdf",
+      "https://www.repository.cam.ac.uk/items/1905139c-e4bb-4d5e-8f59-8bee0f2fe0d3"
+    ],
+    "origin": "docs/AUDITORIA_EXTERNA_2026-12-11.md#12-fuentes-y-trazabilidad",
+    "note": "Bijkerk y colaboradores, European Heart Journal, 2026. DOI 10.1093/eurheartj/ehag698, texto completo consultado en PDF, manuscrito aceptado y licencia en Cambridge. Revisar en particular métodos de calibración/validación: inclusión de cohortes argentinas no equivale a calibración externa argentina demostrada.",
+    "status": "inherited_from_audit",
+    "rights": "see audit; verify individual artifact",
+    "reviewed_on": "2026-12-11",
+    "clinical_use": false
+  },
+  {
+    "id": "AUD-S08",
+    "title": "OMS 2019.",
+    "kind": "bibliographic_group",
+    "urls": [
+      "https://doi.org/10.1016/S2214-109X(19"
+    ],
+    "origin": "docs/AUDITORIA_EXTERNA_2026-12-11.md#12-fuentes-y-trazabilidad",
+    "note": "WHO CVD Risk Chart Working Group. DOI 10.1016/S2214-109X(19)30318-330318-3). Modelo regional cardiovascular; la implementación elegida debe coincidir en desenlace, elegibilidad y versión.",
+    "status": "inherited_from_audit",
+    "rights": "see audit; verify individual artifact",
+    "reviewed_on": "2026-12-11",
+    "clinical_use": false
+  },
+  {
+    "id": "AUD-S09",
+    "title": "Suemoto.",
+    "kind": "bibliographic_group",
+    "urls": [
+      "https://eprognosis.ucsf.edu/suemoto.php",
+      "https://pubmed.ncbi.nlm.nih.gov/27522061/"
+    ],
+    "origin": "docs/AUDITORIA_EXTERNA_2026-12-11.md#12-fuentes-y-trazabilidad",
+    "note": "Calculador y descripción de autores en ePrognosis, artículo original, PMID 27522061, DOI 10.1093/gerona/glw166. Se consultó descripción oficial y registro del artículo; no se verificó licencia comercial de código.",
+    "status": "inherited_from_audit",
+    "rights": "see audit; verify individual artifact",
+    "reviewed_on": "2026-12-11",
+    "clinical_use": false
+  },
+  {
+    "id": "AUD-S10",
+    "title": "Alex Lee.",
+    "kind": "bibliographic_group",
+    "urls": [
+      "https://eprognosis.ucsf.edu/alexlee.php?language=English",
+      "https://doi.org/10.1111/jgs.17932"
+    ],
+    "origin": "docs/AUDITORIA_EXTERNA_2026-12-11.md#12-fuentes-y-trazabilidad",
+    "note": "Modelo funcional y de mortalidad en ePrognosis, DOI 10.1111/jgs.17932. Dominio y validación según documentación oficial del calculador; no se presupone validez fuera de mayores de 70.",
+    "status": "inherited_from_audit",
+    "rights": "see audit; verify individual artifact",
+    "reviewed_on": "2026-12-11",
+    "clinical_use": false
+  },
+  {
+    "id": "AUD-S11",
+    "title": "QMortality.",
+    "kind": "bibliographic_group",
+    "urls": [
+      "https://www.bmj.com/content/358/bmj.j4208"
+    ],
+    "origin": "docs/AUDITORIA_EXTERNA_2026-12-11.md#12-fuentes-y-trazabilidad",
+    "note": "BMJ 2017;358:j4208, DOI 10.1136/bmj.j4208. Información del artículo indexado; artefacto actual y sus condiciones deben comprobarse antes de reutilización.",
+    "status": "inherited_from_audit",
+    "rights": "see audit; verify individual artifact",
+    "reviewed_on": "2026-12-11",
+    "clinical_use": false
+  },
+  {
+    "id": "AUD-S12",
+    "title": "LIFE-CVD2.",
+    "kind": "bibliographic_group",
+    "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11464100/"
+    ],
+    "origin": "docs/AUDITORIA_EXTERNA_2026-12-11.md#12-fuentes-y-trazabilidad",
+    "note": "Texto completo, DOI 10.1093/eurjpc/zwae174. Fuente metodológica para beneficio cardiovascular y competencia de mortalidad; no adoptado como modelo argentino.",
+    "status": "inherited_from_audit",
+    "rights": "see audit; verify individual artifact",
+    "reviewed_on": "2026-12-11",
+    "clinical_use": false
+  },
+  {
+    "id": "AUD-S13",
+    "title": "DemPoRT.",
+    "kind": "bibliographic_group",
+    "urls": [
+      "https://jech.bmj.com/content/75/9/843"
+    ],
+    "origin": "docs/AUDITORIA_EXTERNA_2026-12-11.md#12-fuentes-y-trazabilidad",
+    "note": "Artículo, DOI 10.1136/jech-2020-214797. Dominio y desenlace identificados; no se realizó extracción exhaustiva de coeficientes ni reproducción.",
+    "status": "inherited_from_audit",
+    "rights": "see audit; verify individual artifact",
+    "reviewed_on": "2026-12-11",
+    "clinical_use": false
+  },
+  {
+    "id": "AUD-S14",
+    "title": "AHA PREVENT.",
+    "kind": "bibliographic_group",
+    "urls": [
+      "https://professional.heart.org/en/guidelines-and-statements/about-prevent-calculator/"
+    ],
+    "origin": "docs/AUDITORIA_EXTERNA_2026-12-11.md#12-fuentes-y-trazabilidad",
+    "note": "Página oficial de ecuaciones, uso y código. La oferta de acceso mediante licencia no se interpreta como aprobación de un uso concreto.",
+    "status": "inherited_from_audit",
+    "rights": "see audit; verify individual artifact",
+    "reviewed_on": "2026-12-11",
+    "clinical_use": false
+  },
+  {
+    "id": "AUD-S15",
+    "title": "OMS/OPS e implementación.",
+    "kind": "bibliographic_group",
+    "urls": [
+      "https://www.paho.org/es/hearts-americas/calculadora-riesgo-cardiovascular",
+      "https://github.com/cran/WHORiskCalculator/blob/master/DESCRIPTION"
+    ],
+    "origin": "docs/AUDITORIA_EXTERNA_2026-12-11.md#12-fuentes-y-trazabilidad",
+    "note": "Calculadora HEARTS de OPS, WHORiskCalculator DESCRIPTION. Paquete revisado 1.1.0, licencia MIT; no implica certificación OMS del código de terceros.",
+    "status": "inherited_from_audit",
+    "rights": "see audit; verify individual artifact",
+    "reviewed_on": "2026-12-11",
+    "clinical_use": false
+  },
+  {
+    "id": "AUD-S16",
+    "title": "DYNAMO-HIA.",
+    "kind": "bibliographic_group",
+    "urls": [
+      "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0033317",
+      "https://www.dynamo-hia.eu/sites/default/files/2018-04/DYNAMO_USERMANUAL_2.0.8_0.pdf",
+      "https://dynamo-hia.github.io/software",
+      "https://github.com/Dynamo-HIA/dynamo-hia/blob/main/LICENCE.md"
+    ],
+    "origin": "docs/AUDITORIA_EXTERNA_2026-12-11.md#12-fuentes-y-trazabilidad",
+    "note": "Método original, DOI 10.1371/journal.pone.0033317, manual, software actual, licencia EUPL 1.2 revisada. Revisión del enfoque de un factor y categorías compuestas, no benchmark de ejecución.",
+    "status": "inherited_from_audit",
+    "rights": "see audit; verify individual artifact",
+    "reviewed_on": "2026-12-11",
+    "clinical_use": false
+  },
+  {
+    "id": "AUD-S17",
+    "title": "Health-GPS.",
+    "kind": "bibliographic_group",
+    "urls": [
+      "https://imperialchepi.github.io/healthgps/",
+      "https://github.com/imperialCHEPI/healthgps",
+      "https://github.com/imperialCHEPI/healthgps/blob/main/LICENSE.txt"
+    ],
+    "origin": "docs/AUDITORIA_EXTERNA_2026-12-11.md#12-fuentes-y-trazabilidad",
+    "note": "Documentación oficial, código, BSD 3-Clause. Licencia de código verificada; datos, módulos y ecuaciones concretos requieren inventario propio.",
+    "status": "inherited_from_audit",
+    "rights": "see audit; verify individual artifact",
+    "reviewed_on": "2026-12-11",
+    "clinical_use": false
+  },
+  {
+    "id": "AUD-S18",
+    "title": "Vivarium.",
+    "kind": "bibliographic_group",
+    "urls": [
+      "https://github.com/ihmeuw/vivarium",
+      "https://github.com/ihmeuw/vivarium/blob/main/LICENSE.txt"
+    ],
+    "origin": "docs/AUDITORIA_EXTERNA_2026-12-11.md#12-fuentes-y-trazabilidad",
+    "note": "Repositorio, LICENSE.txt actual. Se tomó la licencia actual BSD 3-Clause, no menciones antiguas de documentación secundaria.",
+    "status": "inherited_from_audit",
+    "rights": "see audit; verify individual artifact",
+    "reviewed_on": "2026-12-11",
+    "clinical_use": false
+  },
+  {
+    "id": "AUD-S19",
+    "title": "hesim.",
+    "kind": "bibliographic_group",
+    "urls": [
+      "https://hesim-dev.github.io/hesim/",
+      "https://github.com/hesim-dev/hesim/blob/master/DESCRIPTION"
+    ],
+    "origin": "docs/AUDITORIA_EXTERNA_2026-12-11.md#12-fuentes-y-trazabilidad",
+    "note": "Documentación, DESCRIPTION. Versión consultada 0.5.8, GPL-3; no se ejecutaron simulaciones.",
+    "status": "inherited_from_audit",
+    "rights": "see audit; verify individual artifact",
+    "reviewed_on": "2026-12-11",
+    "clinical_use": false
+  },
+  {
+    "id": "AUD-S20",
+    "title": "OHDSI.",
+    "kind": "bibliographic_group",
+    "urls": [
+      "https://github.com/OHDSI/PatientLevelPrediction",
+      "https://github.com/OHDSI/PatientLevelPrediction/blob/main/DESCRIPTION",
+      "https://ohdsi.github.io/CommonDataModel/"
+    ],
+    "origin": "docs/AUDITORIA_EXTERNA_2026-12-11.md#12-fuentes-y-trazabilidad",
+    "note": "PatientLevelPrediction, DESCRIPTION, OMOP Common Data Model. PLP 6.7.1 declara Apache 2.0; documentación, vocabularios y datos se revisan aparte.",
+    "status": "inherited_from_audit",
+    "rights": "see audit; verify individual artifact",
+    "reviewed_on": "2026-12-11",
+    "clinical_use": false
+  },
+  {
+    "id": "AUD-S21",
+    "title": "Interoperabilidad y datos sintéticos.",
+    "kind": "bibliographic_group",
+    "urls": [
+      "https://github.com/synthetichealth/synthea/blob/master/LICENSE",
+      "https://github.com/hapifhir/hapi-fhir/blob/master/LICENSE.txt"
+    ],
+    "origin": "docs/AUDITORIA_EXTERNA_2026-12-11.md#12-fuentes-y-trazabilidad",
+    "note": "Synthea, licencia Apache 2.0, HAPI FHIR, licencia Apache 2.0. Licencias principales revisadas, sin auditoría completa de dependencias.",
+    "status": "inherited_from_audit",
+    "rights": "see audit; verify individual artifact",
+    "reviewed_on": "2026-12-11",
+    "clinical_use": false
+  },
+  {
+    "id": "AUD-S22",
+    "title": "Otras herramientas.",
+    "kind": "bibliographic_group",
+    "urls": [
+      "https://simpaths.org/",
+      "https://github.com/m-aljasem/PyCVDRisk"
+    ],
+    "origin": "docs/AUDITORIA_EXTERNA_2026-12-11.md#12-fuentes-y-trazabilidad",
+    "note": "SimPaths, sitio oficial, PyCVDRisk, repositorio. SimPaths declara EUPL 1.2. PyCVDRisk se usó para exploración secundaria, sin admitir automáticamente modelos o licencias transitivas.",
+    "status": "inherited_from_audit",
+    "rights": "see audit; verify individual artifact",
+    "reviewed_on": "2026-12-11",
+    "clinical_use": false
+  },
+  {
+    "id": "AUD-S23",
+    "title": "Mortalidad INDEC y derechos.",
+    "kind": "bibliographic_group",
+    "urls": [
+      "https://censo.gob.ar/index.php/proyecciones/",
+      "https://www.indec.gob.ar/ftp/cuadros/publicaciones/politica_difusion_indec.pdf",
+      "https://creativecommons.org/licenses/by-sa/4.0/deed.es"
+    ],
+    "origin": "docs/AUDITORIA_EXTERNA_2026-12-11.md#12-fuentes-y-trazabilidad",
+    "note": "Proyecciones y documentos oficiales, política de difusión INDEC, licencia CC BY-SA 4.0 enlazada desde INDEC. Se identificaron tablas abreviadas 2019 y mortalidad 2020–2022; no se extrajeron ni aplicaron tasas en esta auditoría.",
+    "status": "inherited_from_audit",
+    "rights": "see audit; verify individual artifact",
+    "reviewed_on": "2026-12-11",
+    "clinical_use": false
+  },
+  {
+    "id": "AUD-S24",
+    "title": "ENFR.",
+    "kind": "bibliographic_group",
+    "urls": [
+      "https://www.indec.gob.ar/indec/web/Nivel4-Tema-4-32-68",
+      "https://www.indec.gob.ar/indec/web/Institucional-Indec-BasesDeDatos-8"
+    ],
+    "origin": "docs/AUDITORIA_EXTERNA_2026-12-11.md#12-fuentes-y-trazabilidad",
+    "note": "Página oficial INDEC, bases de datos. Alcance de ENFR 2018 y disponibilidad pública revisados; no se descargó una base para calcular distribuciones.",
+    "status": "inherited_from_audit",
+    "rights": "see audit; verify individual artifact",
+    "reviewed_on": "2026-12-11",
+    "clinical_use": false
+  },
+  {
+    "id": "AUD-S25",
+    "title": "DEIS.",
+    "kind": "bibliographic_group",
+    "urls": [
+      "https://www.argentina.gob.ar/salud/deis/datos/defunciones"
+    ],
+    "origin": "docs/AUDITORIA_EXTERNA_2026-12-11.md#12-fuentes-y-trazabilidad",
+    "note": "Datos de defunciones. Se identificó disponibilidad de estadísticas 2024. Licencia específica y diccionario del conjunto que finalmente se incorpore deben cerrarse; no se realizó enlace de personas.",
+    "status": "inherited_from_audit",
+    "rights": "see audit; verify individual artifact",
+    "reviewed_on": "2026-12-11",
+    "clinical_use": false
+  },
+  {
+    "id": "AUD-S26",
+    "title": "CESCAS.",
+    "kind": "bibliographic_group",
+    "urls": [
+      "https://estudiocescas.iecs.org.ar/en/",
+      "https://rac.sac.org.ar/index.php/rac/article/view/1075"
+    ],
+    "origin": "docs/AUDITORIA_EXTERNA_2026-12-11.md#12-fuentes-y-trazabilidad",
+    "note": "Sitio del estudio/IECS, evaluación histórica de modelos cardiovasculares. No se solicitó ni obtuvo acceso a microdatos. El artículo histórico no debe confundirse con validación del modelo LAC publicado en 2022.",
+    "status": "inherited_from_audit",
+    "rights": "see audit; verify individual artifact",
+    "reviewed_on": "2026-12-11",
+    "clinical_use": false
+  },
+  {
+    "id": "AUD-S27",
+    "title": "ANMAT.",
+    "kind": "bibliographic_group",
+    "urls": [
+      "https://www.argentina.gob.ar/noticias/anmat-actualiza-los-criterios-regulatorios-para-software-como-dispositivo-medico-samd",
+      "https://opinionpublica.anmat.gob.ar/Home"
+    ],
+    "origin": "docs/AUDITORIA_EXTERNA_2026-12-11.md#12-fuentes-y-trazabilidad",
+    "note": "Actualización oficial de criterios SaMD, 10/09/2026, consulta pública. Proyecto identificado ANMAT-PME-SME001-00, consulta 4–14/12/2026. La consulta es temporal y no prueba aprobación de la norma propuesta.",
+    "status": "inherited_from_audit",
+    "rights": "see audit; verify individual artifact",
+    "reviewed_on": "2026-12-11",
+    "clinical_use": false
+  },
+  {
+    "id": "AUD-S28",
+    "title": "Datos personales.",
+    "kind": "bibliographic_group",
+    "urls": [
+      "https://www.argentina.gob.ar/normativa/nacional/ley-25326-64790/texto",
+      "https://www.argentina.gob.ar/transferencias-internacionales"
+    ],
+    "origin": "docs/AUDITORIA_EXTERNA_2026-12-11.md#12-fuentes-y-trazabilidad",
+    "note": "Ley 25.326, texto oficial, AAIP, transferencias internacionales. Evaluación del encuadre general; el producto final requiere determinación concreta de responsables, tratamientos y mecanismos.",
+    "status": "inherited_from_audit",
+    "rights": "see audit; verify individual artifact",
+    "reviewed_on": "2026-12-11",
+    "clinical_use": false
+  },
+  {
+    "id": "AUD-S29",
+    "title": "Historia clínica.",
+    "kind": "bibliographic_group",
+    "urls": [
+      "https://www.argentina.gob.ar/normativa/nacional/ley-26529-160432/texto"
+    ],
+    "origin": "docs/AUDITORIA_EXTERNA_2026-12-11.md#12-fuentes-y-trazabilidad",
+    "note": "Ley 26.529, texto oficial. Conservación mínima y derechos del paciente; no equivale a afirmar que todo dato de una app de bienestar es automáticamente historia clínica.",
+    "status": "inherited_from_audit",
+    "rights": "see audit; verify individual artifact",
+    "reviewed_on": "2026-12-11",
+    "clinical_use": false
+  },
+  {
+    "id": "AUD-S30",
+    "title": "Interoperabilidad argentina.",
+    "kind": "bibliographic_group",
+    "urls": [
+      "https://www.argentina.gob.ar/normativa/nacional/ley-27706-380710/texto",
+      "https://www.argentina.gob.ar/salud/digital/estandares",
+      "https://conectaton.msal.gob.ar/"
+    ],
+    "origin": "docs/AUDITORIA_EXTERNA_2026-12-11.md#12-fuentes-y-trazabilidad",
+    "note": "Ley 27.706, Ministerio de Salud, estándares, Conectatón e implementación IPS. Borrador IPS 0.1.0 consultado, basado en FHIR 4.0.1; no se presume despliegue universal.",
+    "status": "inherited_from_audit",
+    "rights": "see audit; verify individual artifact",
+    "reviewed_on": "2026-12-11",
+    "clinical_use": false
+  },
+  {
+    "id": "AUD-S31",
+    "title": "Seguridad.",
+    "kind": "bibliographic_group",
+    "urls": [
+      "https://github.com/OWASP/ASVS/blob/master/5.0/en/0x25-V16-Security-Logging-and-Error-Handling.md"
+    ],
+    "origin": "docs/AUDITORIA_EXTERNA_2026-12-11.md#12-fuentes-y-trazabilidad",
+    "note": "OWASP ASVS 5, registro de eventos y errores. Referencia para futuros requisitos verificables; no certificación de una aplicación inexistente.",
+    "status": "inherited_from_audit",
+    "rights": "see audit; verify individual artifact",
+    "reviewed_on": "2026-12-11",
+    "clinical_use": false
+  },
+  {
+    "id": "AUD-S32",
+    "title": "Comunicación de riesgos.",
+    "kind": "bibliographic_group",
+    "urls": [
+      "https://www.nice.org.uk/guidance/ng197/chapter/Recommendations"
+    ],
+    "origin": "docs/AUDITORIA_EXTERNA_2026-12-11.md#12-fuentes-y-trazabilidad",
+    "note": "NICE NG197, recomendaciones de decisión compartida. Riesgos absolutos, frecuencias naturales, consistencia de denominador/plazo y encuadre equilibrado.",
+    "status": "inherited_from_audit",
+    "rights": "see audit; verify individual artifact",
+    "reviewed_on": "2026-12-11",
+    "clinical_use": false
+  },
+  {
+    "id": "AUD-S33",
+    "title": "Causalidad y g-fórmula.",
+    "kind": "bibliographic_group",
+    "urls": [
+      "https://www.hsph.harvard.edu/miguel-hernan/wp-content/uploads/sites/1268/2024/01/hernanrobins_WhatIf_2jan24.pdf",
+      "https://github.com/CausalInference/gfoRmula/blob/master/DESCRIPTION"
+    ],
+    "origin": "docs/AUDITORIA_EXTERNA_2026-12-11.md#12-fuentes-y-trazabilidad",
+    "note": "Hernán y Robins, Causal Inference: What If, gfoRmula DESCRIPTION. Métodos y licencia GPL-3 no reemplazan datos ni supuestos causales.",
+    "status": "inherited_from_audit",
+    "rights": "see audit; verify individual artifact",
+    "reviewed_on": "2026-12-11",
+    "clinical_use": false
+  },
+  {
+    "id": "AUD-S34",
+    "title": "Composición del tiempo.",
+    "kind": "bibliographic_group",
+    "urls": [
+      "https://doi.org/10.1093/aje/kwag249"
+    ],
+    "origin": "docs/AUDITORIA_EXTERNA_2026-12-11.md#12-fuentes-y-trazabilidad",
+    "note": "Estudio metodológico/aplicado, American Journal of Epidemiology, DOI 10.1093/aje/kwag249. Se utiliza para el problema de sustitución de actividades, no para prescribir una dosis ni trasladar coeficientes individuales.",
+    "status": "inherited_from_audit",
+    "rights": "see audit; verify individual artifact",
+    "reviewed_on": "2026-12-11",
+    "clinical_use": false
+  },
+  {
+    "id": "AUD-S35",
+    "title": "Tamaño para validación externa.",
+    "kind": "bibliographic_group",
+    "urls": [
+      "https://www.bmj.com/content/384/bmj-2023-074821.long"
+    ],
+    "origin": "docs/AUDITORIA_EXTERNA_2026-12-11.md#12-fuentes-y-trazabilidad",
+    "note": "Riley y colaboradores. BMJ 2024;384:e074821. Diseño basado en precisión y objetivos de evaluación, sin adoptar aquí un tamaño muestral universal.",
+    "status": "inherited_from_audit",
+    "rights": "see audit; verify individual artifact",
+    "reviewed_on": "2026-12-11",
+    "clinical_use": false
+  },
+  {
+    "id": "AUD-S36",
+    "title": "Derechos de datos y materiales.",
+    "kind": "bibliographic_group",
+    "urls": [
+      "https://www.healthdata.org/sites/default/files/files/free-of-charge_non-commercial_user_agreement.pdf",
+      "https://www.who.int/about/policies/publishing/copyright"
+    ],
+    "origin": "docs/AUDITORIA_EXTERNA_2026-12-11.md#12-fuentes-y-trazabilidad",
+    "note": "IHME, acuerdo gratuito de uso no comercial, OMS, política de derechos. El acuerdo IHME se verificó mediante texto indexado; debe obtenerse y revisar el acuerdo concreto aplicable al dataset y finalidad elegidos.",
+    "status": "inherited_from_audit",
+    "rights": "see audit; verify individual artifact",
+    "reviewed_on": "2026-12-11",
+    "clinical_use": false
+  },
+  {
+    "id": "AUD-S37",
+    "title": "Instrumentos.",
+    "kind": "bibliographic_group",
+    "urls": [
+      "https://www.mocacognition.com/terms-of-use",
+      "https://registration.euroqol.org/",
+      "https://euroqol.org/wp-content/uploads/2024/02/EQ-5D-User-License-Policy-10SEP2024.pdf"
+    ],
+    "origin": "docs/AUDITORIA_EXTERNA_2026-12-11.md#12-fuentes-y-trazabilidad",
+    "note": "MoCA, términos de uso consultados, registro EuroQol, política de licencia EQ-5D. No se obtuvo cotización ni autorización de incorporación a Healthspan.",
+    "status": "inherited_from_audit",
+    "rights": "see audit; verify individual artifact",
+    "reviewed_on": "2026-12-11",
+    "clinical_use": false
+  },
+  {
+    "id": "AUD-S38",
+    "title": "Productos y referencias de uso.",
+    "kind": "bibliographic_group",
+    "urls": [
+      "https://www.u-prevent.com/calculators",
+      "https://info.insidetracker.com/aging",
+      "https://news.ki.se/extensive-study-of-five-year-mortality-risk"
+    ],
+    "origin": "docs/AUDITORIA_EXTERNA_2026-12-11.md#12-fuentes-y-trazabilidad",
+    "note": "U-Prevent, InsideTracker, página comercial, Karolinska, investigación UbbLE. Revisión de material público; no prueba de eficacia comercial ni inspección de sesiones autenticadas.",
+    "status": "inherited_from_audit",
+    "rights": "see audit; verify individual artifact",
+    "reviewed_on": "2026-12-11",
+    "clinical_use": false
+  },
+  {
+    "id": "AUD-S39",
+    "title": "Repositorio auditado.",
+    "kind": "bibliographic_group",
+    "urls": [
+      "https://github.com/carenafrancisco-crypto/healthspan/tree/93e64a4df66e08a75f50cc0a2ec1a321ffedda15"
+    ],
+    "origin": "docs/AUDITORIA_EXTERNA_2026-12-11.md#12-fuentes-y-trazabilidad",
+    "note": "Árbol fijado al commit revisado. Fuente de hallazgos documentales y del inventario del apéndice.",
+    "status": "inherited_from_audit",
+    "rights": "see audit; verify individual artifact",
+    "reviewed_on": "2026-12-11",
+    "clinical_use": false
+  },
+  {
+    "id": "AUD-S40",
+    "title": "Hábitos y vida libre de enfermedad.",
+    "kind": "bibliographic_group",
+    "urls": [
+      "https://www.bmj.com/content/368/bmj.l6669"
+    ],
+    "origin": "docs/AUDITORIA_EXTERNA_2026-12-11.md#12-fuentes-y-trazabilidad",
+    "note": "Li y colaboradores. BMJ 2020;368:l6669, DOI 10.1136/bmj.l6669. Estudio observacional; no se extrajeron efectos para una calculadora individual.",
+    "status": "inherited_from_audit",
+    "rights": "see audit; verify individual artifact",
+    "reviewed_on": "2026-12-11",
+    "clinical_use": false
+  },
+  {
+    "id": "LIFE-2024",
+    "title": "Effects of lifestyle-related risk factors on life expectancy: A comprehensive model",
+    "kind": "study",
+    "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10939220/"
+    ],
+    "tags": [
+      "mortality",
+      "methods"
+    ],
+    "note": "NHANES 1999–2014, 38,481 adults ≥20; short-term logistic OR and period life table; examine adjustment around average profile versus population marginal calibration; synthetic cohort not individual long-term validation.",
+    "related_source_ids": [],
+    "origin": "initial targeted web search",
+    "status": "located",
+    "reviewed_on": "2026-12-11",
+    "rights": "pending artifact-specific review",
+    "clinical_use": false
+  },
+  {
+    "id": "AR-PA-2025",
+    "title": "Comparative risk assessment of sitting and physical inactivity in Argentina",
+    "kind": "study",
+    "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/39566959/"
+    ],
+    "tags": [
+      "mortality",
+      "exercise",
+      "Argentina"
+    ],
+    "note": "Population counterfactuals, PIF and HALE; not individual prediction.",
+    "related_source_ids": [],
+    "origin": "initial targeted web search",
+    "status": "located",
+    "reviewed_on": "2026-12-11",
+    "rights": "pending artifact-specific review",
+    "clinical_use": false
+  },
+  {
+    "id": "AR-PA-2022",
+    "title": "Counterfactual physical activity, mortality and life expectancy in Argentina",
+    "kind": "study",
+    "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/35259725/"
+    ],
+    "tags": [
+      "mortality",
+      "exercise",
+      "Argentina"
+    ],
+    "note": "Cause-eliminated life tables, historical population burden.",
+    "related_source_ids": [],
+    "origin": "initial targeted web search",
+    "status": "located",
+    "reviewed_on": "2026-12-11",
+    "rights": "pending artifact-specific review",
+    "clinical_use": false
+  },
+  {
+    "id": "AR-SIT-2023",
+    "title": "Preventable deaths and sedentary behavior in Argentina",
+    "kind": "study",
+    "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/36963365/"
+    ],
+    "tags": [
+      "mortality",
+      "exercise",
+      "Argentina"
+    ],
+    "note": "Population attributable fractions, regional heterogeneity.",
+    "related_source_ids": [],
+    "origin": "initial targeted web search",
+    "status": "located",
+    "reviewed_on": "2026-12-11",
+    "rights": "pending artifact-specific review",
+    "clinical_use": false
+  },
+  {
+    "id": "LIFE-LI-2018",
+    "title": "Impact of Healthy Lifestyle Factors on Life Expectancies in the US Population",
+    "kind": "study",
+    "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/29712712/"
+    ],
+    "tags": [
+      "mortality",
+      "nutrition",
+      "exercise"
+    ],
+    "note": "Cohorts plus NHANES distributions and mortality rates; observational lifestyle score; not treatment effect; do not recommend alcohol.",
+    "related_source_ids": [],
+    "origin": "initial targeted web search",
+    "status": "located",
+    "reviewed_on": "2026-12-11",
+    "rights": "pending artifact-specific review",
+    "clinical_use": false
+  },
+  {
+    "id": "GBD-2023",
+    "title": "GBD 2023 risk factors, diseases and HALE",
+    "kind": "study",
+    "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/pmid/41092926/"
+    ],
+    "tags": [
+      "population",
+      "methods"
+    ],
+    "note": "88 risk factors, 159 outcomes; mediation matrix in appendix 2 table S5; study population methodology, not individual causal calculator.",
+    "related_source_ids": [],
+    "origin": "initial targeted web search",
+    "status": "located",
+    "reviewed_on": "2026-12-11",
+    "rights": "pending artifact-specific review",
+    "clinical_use": false
+  },
+  {
+    "id": "INDEC-2019",
+    "title": "INDEC tables of mortality 2019 and census-based projections",
+    "kind": "dataset",
+    "urls": [
+      "https://censo.gob.ar/index.php/proyecciones/"
+    ],
+    "tags": [
+      "population",
+      "Argentina"
+    ],
+    "note": "Abbreviated period life tables by sex, age and jurisdiction; no patient predictors.",
+    "related_source_ids": [
+      "AUD-S23"
+    ],
+    "origin": "initial targeted web search",
+    "status": "located",
+    "reviewed_on": "2026-12-11",
+    "rights": "pending artifact-specific review",
+    "clinical_use": false
+  },
+  {
+    "id": "NHANES-LMF",
+    "title": "CDC public-use linked mortality files",
+    "kind": "dataset",
+    "urls": [
+      "https://www.cdc.gov/nchs/linked-data/mortality-files/"
+    ],
+    "tags": [
+      "mortality",
+      "biomarkers"
+    ],
+    "note": "NHANES 1999–2018 and NHIS; 2019 LMF; eligibility, sampling, follow-up, terms and perturbation details must be reviewed.",
+    "related_source_ids": [],
+    "origin": "initial targeted web search",
+    "status": "located",
+    "reviewed_on": "2026-12-11",
+    "rights": "pending artifact-specific review",
+    "clinical_use": false
+  },
+  {
+    "id": "NHANES",
+    "title": "NHANES survey data and documentation",
+    "kind": "dataset",
+    "urls": [
+      "https://wwwn.cdc.gov/nchs/nhanes/"
+    ],
+    "tags": [
+      "biomarkers",
+      "nutrition",
+      "exercise"
+    ],
+    "note": "Cycle-specific laboratory, examination and questionnaire data; coverage and harmonization required.",
+    "related_source_ids": [],
+    "origin": "initial targeted web search",
+    "status": "located",
+    "reviewed_on": "2026-12-11",
+    "rights": "pending artifact-specific review",
+    "clinical_use": false
+  },
+  {
+    "id": "GATEWAY",
+    "title": "Gateway to Global Aging Data",
+    "kind": "dataset",
+    "urls": [
+      "https://g2aging.org/"
+    ],
+    "tags": [
+      "autonomy",
+      "cognition",
+      "social"
+    ],
+    "note": "Harmonized HRS-family studies; study-specific access conditions and longitudinal measures.",
+    "related_source_ids": [],
+    "origin": "initial targeted web search",
+    "status": "located",
+    "reviewed_on": "2026-12-11",
+    "rights": "pending artifact-specific review",
+    "clinical_use": false
+  },
+  {
+    "id": "UKB-ACCESS",
+    "title": "UK Biobank access",
+    "kind": "dataset",
+    "urls": [
+      "https://www.ukbiobank.ac.uk/use-our-data/apply-for-access/"
+    ],
+    "tags": [
+      "mortality",
+      "cognition",
+      "biomarkers"
+    ],
+    "note": "Controlled access; official site currently reports new applications paused; recheck before planning; no access obtained.",
+    "related_source_ids": [],
+    "origin": "initial targeted web search",
+    "status": "located",
+    "reviewed_on": "2026-12-11",
+    "rights": "pending artifact-specific review",
+    "clinical_use": false
+  },
+  {
+    "id": "UKB-LIFE",
+    "title": "Healthy lifestyle and longevity genetics, healthy life expectancy at 60",
+    "kind": "study",
+    "urls": [
+      "https://www.ukbiobank.ac.uk/publications/healthy-lifestyle-and-longevity-genetics-associated-with-healthy-life-expectancy-and-years-of-life-gained-at-age-of-60-years-a-prospective-cohort-study/"
+    ],
+    "tags": [
+      "mortality",
+      "healthspan"
+    ],
+    "note": "317,552 participants without NCD at baseline; flexible parametric survival models; observational.",
+    "related_source_ids": [],
+    "origin": "initial targeted web search",
+    "status": "located",
+    "reviewed_on": "2026-12-11",
+    "rights": "pending artifact-specific review",
+    "clinical_use": false
+  },
+  {
+    "id": "UKB-GENES",
+    "title": "Joint effects of genetic predisposition and lifestyles on lifespan",
+    "kind": "study",
+    "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/38684374/"
+    ],
+    "tags": [
+      "mortality",
+      "genetics"
+    ],
+    "note": "Cohort, joint exposure; transport limitations.",
+    "related_source_ids": [],
+    "origin": "initial targeted web search",
+    "status": "located",
+    "reviewed_on": "2026-12-11",
+    "rights": "pending artifact-specific review",
+    "clinical_use": false
+  },
+  {
+    "id": "WHO-HALE",
+    "title": "WHO country profile Argentina",
+    "kind": "dataset",
+    "urls": [
+      "https://www.who.int/data/gho/data/countries/country-details/GHO/argentina"
+    ],
+    "tags": [
+      "population",
+      "healthspan",
+      "Argentina"
+    ],
+    "note": "HALE is population metric, not autonomy years.",
+    "related_source_ids": [],
+    "origin": "initial targeted web search",
+    "status": "located",
+    "reviewed_on": "2026-12-11",
+    "rights": "pending artifact-specific review",
+    "clinical_use": false
+  },
+  {
+    "id": "EX-GARCIA",
+    "title": "Garcia et al. nonoccupational activity dose-response",
+    "kind": "study",
+    "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/36854652/"
+    ],
+    "tags": [
+      "exercise",
+      "mortality"
+    ],
+    "note": "Cohort meta-analysis; marginal MET-hours/week; extract curves and covariance.",
+    "related_source_ids": [],
+    "origin": "initial targeted web search",
+    "status": "located",
+    "reviewed_on": "2026-12-11",
+    "rights": "pending artifact-specific review",
+    "clinical_use": false
+  },
+  {
+    "id": "EX-MOMMA",
+    "title": "Momma et al. muscle strengthening dose-response",
+    "kind": "study",
+    "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/35228201/"
+    ],
+    "tags": [
+      "exercise",
+      "mortality"
+    ],
+    "note": "Cohort meta-analysis; high-volume estimates uncertain; not proof optimal personal dose.",
+    "related_source_ids": [],
+    "origin": "initial targeted web search",
+    "status": "located",
+    "reviewed_on": "2026-12-11",
+    "rights": "pending artifact-specific review",
+    "clinical_use": false
+  },
+  {
+    "id": "EX-JOINT",
+    "title": "Aerobic and muscle strengthening joint dose-response, 416420 US adults",
+    "kind": "study",
+    "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/35953241/"
+    ],
+    "tags": [
+      "exercise",
+      "mortality"
+    ],
+    "note": "Joint categories; inspect overlapping cohorts before pooling.",
+    "related_source_ids": [],
+    "origin": "initial targeted web search",
+    "status": "located",
+    "reviewed_on": "2026-12-11",
+    "rights": "pending artifact-specific review",
+    "clinical_use": false
+  },
+  {
+    "id": "EX-SED",
+    "title": "Ekelund et al. accelerometer activity and sedentary time",
+    "kind": "study",
+    "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/31434697/"
+    ],
+    "tags": [
+      "exercise",
+      "mortality"
+    ],
+    "note": "Harmonized cohort meta-analysis; device measures not directly equivalent to self-report.",
+    "related_source_ids": [],
+    "origin": "initial targeted web search",
+    "status": "located",
+    "reviewed_on": "2026-12-11",
+    "rights": "pending artifact-specific review",
+    "clinical_use": false
+  },
+  {
+    "id": "EX-SED-JOINT",
+    "title": "Ekelund et al. joint sedentary time and MVPA",
+    "kind": "study",
+    "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/33239356/"
+    ],
+    "tags": [
+      "exercise",
+      "mortality"
+    ],
+    "note": "Joint associations; supports separate sitting and activity axes.",
+    "related_source_ids": [],
+    "origin": "initial targeted web search",
+    "status": "located",
+    "reviewed_on": "2026-12-11",
+    "rights": "pending artifact-specific review",
+    "clinical_use": false
+  },
+  {
+    "id": "EX-CRF",
+    "title": "Cardiorespiratory fitness overview of meta-analyses",
+    "kind": "study",
+    "urls": [
+      "https://bjsm.bmj.com/content/58/10/556"
+    ],
+    "tags": [
+      "exercise",
+      "mortality"
+    ],
+    "note": "Predictive associations; overlapping reviews; not independent intervention effects.",
+    "related_source_ids": [],
+    "origin": "initial targeted web search",
+    "status": "located",
+    "reviewed_on": "2026-12-11",
+    "rights": "pending artifact-specific review",
+    "clinical_use": false
+  },
+  {
+    "id": "EX-CRF-BMI",
+    "title": "Cardiorespiratory fitness and BMI joint association",
+    "kind": "study",
+    "urls": [
+      "https://bjsm.bmj.com/content/early/2024/11/07/bjsports-2024-108748"
+    ],
+    "tags": [
+      "exercise",
+      "adiposity",
+      "mortality"
+    ],
+    "note": "Fit/unfit joint strata; no evidence that fitness cancels other individual risk.",
+    "related_source_ids": [],
+    "origin": "initial targeted web search",
+    "status": "located",
+    "reviewed_on": "2026-12-11",
+    "rights": "pending artifact-specific review",
+    "clinical_use": false
+  },
+  {
+    "id": "EX-GRIP",
+    "title": "PURE grip strength and mortality",
+    "kind": "study",
+    "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/25982160/"
+    ],
+    "tags": [
+      "autonomy",
+      "exercise",
+      "mortality"
+    ],
+    "note": "Multinational cohort; predictive, not causal benefit of raising grip.",
+    "related_source_ids": [],
+    "origin": "initial targeted web search",
+    "status": "located",
+    "reviewed_on": "2026-12-11",
+    "rights": "pending artifact-specific review",
+    "clinical_use": false
+  },
+  {
+    "id": "EX-RUCK",
+    "title": "Military load carriage effects on gait",
+    "kind": "study",
+    "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/33540208/"
+    ],
+    "tags": [
+      "exercise",
+      "rucking"
+    ],
+    "note": "Military gait study review; no direct civilian longevity dose.",
+    "related_source_ids": [],
+    "origin": "initial targeted web search",
+    "status": "located",
+    "reviewed_on": "2026-12-11",
+    "rights": "pending artifact-specific review",
+    "clinical_use": false
+  },
+  {
+    "id": "EX-WHO",
+    "title": "WHO physical activity and sedentary behaviour guidelines",
+    "kind": "guideline",
+    "urls": [
+      "https://www.who.int/publications/i/item/9789240014886"
+    ],
+    "tags": [
+      "exercise"
+    ],
+    "note": "Public health recommendation; no individual absolute risk effect.",
+    "related_source_ids": [],
+    "origin": "initial targeted web search",
+    "status": "located",
+    "reviewed_on": "2026-12-11",
+    "rights": "pending artifact-specific review",
+    "clinical_use": false
+  },
+  {
+    "id": "TOB-JHA",
+    "title": "Jha et al. smoking and cessation",
+    "kind": "study",
+    "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/23343063/"
+    ],
+    "tags": [
+      "smoking",
+      "mortality"
+    ],
+    "note": "US cohort; age at cessation and sex-specific HR; distinguish former/never.",
+    "related_source_ids": [],
+    "origin": "initial targeted web search",
+    "status": "located",
+    "reviewed_on": "2026-12-11",
+    "rights": "pending artifact-specific review",
+    "clinical_use": false
+  },
+  {
+    "id": "TOB-CHO",
+    "title": "Smoking cessation short and longer-term mortality",
+    "kind": "study",
+    "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/38329816/"
+    ],
+    "tags": [
+      "smoking",
+      "mortality"
+    ],
+    "note": "Multiple cohorts; duration of cessation and observational bias.",
+    "related_source_ids": [],
+    "origin": "initial targeted web search",
+    "status": "located",
+    "reviewed_on": "2026-12-11",
+    "rights": "pending artifact-specific review",
+    "clinical_use": false
+  },
+  {
+    "id": "SOC-HOLT",
+    "title": "Holt-Lunstad et al. social relationships and mortality",
+    "kind": "study",
+    "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/20668659/"
+    ],
+    "tags": [
+      "social",
+      "mortality"
+    ],
+    "note": "Meta-analysis; structural and functional support distinct; OR not HR.",
+    "related_source_ids": [],
+    "origin": "initial targeted web search",
+    "status": "located",
+    "reviewed_on": "2026-12-11",
+    "rights": "pending artifact-specific review",
+    "clinical_use": false
+  },
+  {
+    "id": "SLEEP-REG",
+    "title": "Windred et al. sleep regularity and mortality",
+    "kind": "study",
+    "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/37738616/"
+    ],
+    "tags": [
+      "sleep",
+      "mortality"
+    ],
+    "note": "Actigraphy, regularity vs duration; observational.",
+    "related_source_ids": [],
+    "origin": "initial targeted web search",
+    "status": "located",
+    "reviewed_on": "2026-12-11",
+    "rights": "pending artifact-specific review",
+    "clinical_use": false
+  },
+  {
+    "id": "SLEEP-DOSE",
+    "title": "Sleep duration and mortality dose-response",
+    "kind": "study",
+    "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/28889101/"
+    ],
+    "tags": [
+      "sleep",
+      "mortality"
+    ],
+    "note": "Cohort meta-analysis; reverse causation and self-report.",
+    "related_source_ids": [],
+    "origin": "initial targeted web search",
+    "status": "located",
+    "reviewed_on": "2026-12-11",
+    "rights": "pending artifact-specific review",
+    "clinical_use": false
+  },
+  {
+    "id": "MED-COG",
+    "title": "Mindfulness enhances cognitive functioning: 111 RCTs",
+    "kind": "study",
+    "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/37578065/"
+    ],
+    "tags": [
+      "meditation",
+      "cognition"
+    ],
+    "note": "Separate active controls and no-treatment; meditation-naive participants; distinct cognitive outcomes.",
+    "related_source_ids": [],
+    "origin": "initial targeted web search",
+    "status": "located",
+    "reviewed_on": "2026-12-11",
+    "rights": "pending artifact-specific review",
+    "clinical_use": false
+  },
+  {
+    "id": "MED-EEG",
+    "title": "Neurophysiology of mindfulness EEG oscillations",
+    "kind": "study",
+    "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/26441373/"
+    ],
+    "tags": [
+      "meditation",
+      "EEG"
+    ],
+    "note": "Alpha and theta heterogeneous; rest baseline and expertise matter.",
+    "related_source_ids": [],
+    "origin": "initial targeted web search",
+    "status": "located",
+    "reviewed_on": "2026-12-11",
+    "rights": "pending artifact-specific review",
+    "clinical_use": false
+  },
+  {
+    "id": "MED-IMM",
+    "title": "Mindfulness meditation and immune system RCT review",
+    "kind": "study",
+    "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/26799456/"
+    ],
+    "tags": [
+      "meditation",
+      "immunity"
+    ],
+    "note": "Biomarkers and antibody response, not universal immunity measure.",
+    "related_source_ids": [],
+    "origin": "initial targeted web search",
+    "status": "located",
+    "reviewed_on": "2026-12-11",
+    "rights": "pending artifact-specific review",
+    "clinical_use": false
+  },
+  {
+    "id": "SAUNA",
+    "title": "Laukkanen et al. sauna and mortality",
+    "kind": "study",
+    "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/25705824/"
+    ],
+    "tags": [
+      "sauna",
+      "mortality"
+    ],
+    "note": "2315 Finnish men age 42–60; observational, transport uncertain.",
+    "related_source_ids": [],
+    "origin": "initial targeted web search",
+    "status": "located",
+    "reviewed_on": "2026-12-11",
+    "rights": "pending artifact-specific review",
+    "clinical_use": false
+  },
+  {
+    "id": "SAUNA-CRF",
+    "title": "Joint sauna and fitness associations",
+    "kind": "study",
+    "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/28972808/"
+    ],
+    "tags": [
+      "sauna",
+      "exercise",
+      "mortality"
+    ],
+    "note": "Joint cohort; check KIHD overlap with sauna papers.",
+    "related_source_ids": [],
+    "origin": "initial targeted web search",
+    "status": "located",
+    "reviewed_on": "2026-12-11",
+    "rights": "pending artifact-specific review",
+    "clinical_use": false
+  },
+  {
+    "id": "COLD",
+    "title": "Cain et al. cold water immersion health and wellbeing",
+    "kind": "study",
+    "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/39879231/"
+    ],
+    "tags": [
+      "cold",
+      "recovery",
+      "immunity"
+    ],
+    "note": "Systematic review; extract timing and endpoint separately; no longevity effect established.",
+    "related_source_ids": [],
+    "origin": "initial targeted web search",
+    "status": "located",
+    "reviewed_on": "2026-12-11",
+    "rights": "pending artifact-specific review",
+    "clinical_use": false
+  },
+  {
+    "id": "COLD-RT",
+    "title": "Postexercise cold water immersion and hypertrophy",
+    "kind": "study",
+    "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11235606/"
+    ],
+    "tags": [
+      "cold",
+      "exercise"
+    ],
+    "note": "Meta-analysis of resistance training hypertrophy; timing and training context.",
+    "related_source_ids": [],
+    "origin": "initial targeted web search",
+    "status": "located",
+    "reviewed_on": "2026-12-11",
+    "rights": "pending artifact-specific review",
+    "clinical_use": false
+  },
+  {
+    "id": "COG-LANCET",
+    "title": "Lancet 2024 dementia commission",
+    "kind": "review",
+    "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/39096926/"
+    ],
+    "tags": [
+      "cognition",
+      "dementia"
+    ],
+    "note": "Population risk factors not individual percentage of dementia prevented.",
+    "related_source_ids": [],
+    "origin": "initial targeted web search",
+    "status": "located",
+    "reviewed_on": "2026-12-11",
+    "rights": "pending artifact-specific review",
+    "clinical_use": false
+  },
+  {
+    "id": "COG-FINGER",
+    "title": "FINGER multidomain RCT",
+    "kind": "study",
+    "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/25771249/"
+    ],
+    "tags": [
+      "cognition",
+      "exercise",
+      "nutrition"
+    ],
+    "note": "Two-year multicomponent intervention in at-risk older adults; cannot isolate each component from bundled intervention.",
+    "related_source_ids": [],
+    "origin": "initial targeted web search",
+    "status": "located",
+    "reviewed_on": "2026-12-11",
+    "rights": "pending artifact-specific review",
+    "clinical_use": false
+  },
+  {
+    "id": "BMI-GLOBAL",
+    "title": "Global BMI Mortality Collaboration 239 prospective studies",
+    "kind": "study",
+    "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/27423262/"
+    ],
+    "tags": [
+      "adiposity",
+      "mortality"
+    ],
+    "note": "Individual-participant meta-analysis; smoking and reverse causation; BMI not fat percentage.",
+    "related_source_ids": [],
+    "origin": "initial targeted web search",
+    "status": "located",
+    "reviewed_on": "2026-12-11",
+    "rights": "pending artifact-specific review",
+    "clinical_use": false
+  },
+  {
+    "id": "BP-BPLTTC",
+    "title": "Pharmacological BP lowering IPD meta-analysis",
+    "kind": "study",
+    "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/33933205/"
+    ],
+    "tags": [
+      "cardiovascular",
+      "blood_pressure"
+    ],
+    "note": "Randomized treatment effects; comparator, population and clinical constraints; not equivalent to exercise BP change.",
+    "related_source_ids": [],
+    "origin": "initial targeted web search",
+    "status": "located",
+    "reviewed_on": "2026-12-11",
+    "rights": "pending artifact-specific review",
+    "clinical_use": false
+  },
+  {
+    "id": "SEX-ELSA",
+    "title": "Decline in sexuality and wellbeing in older adults",
+    "kind": "study",
+    "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/30699876/"
+    ],
+    "tags": [
+      "sexuality",
+      "wellbeing"
+    ],
+    "note": "ELSA age ≥50; self-reported changes, cross-sectional analysis; not longitudinal individual projection.",
+    "related_source_ids": [],
+    "origin": "initial targeted web search",
+    "status": "located",
+    "reviewed_on": "2026-12-11",
+    "rights": "pending artifact-specific review",
+    "clinical_use": false
+  },
+  {
+    "id": "SEX-ANDRO",
+    "title": "Concord longitudinal sexual function and androgen status",
+    "kind": "study",
+    "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/25629357/"
+    ],
+    "tags": [
+      "sexuality",
+      "endocrine"
+    ],
+    "note": "Men ≥70 followed 2 years; associations of changes, baseline hormones not predictive.",
+    "related_source_ids": [],
+    "origin": "initial targeted web search",
+    "status": "located",
+    "reviewed_on": "2026-12-11",
+    "rights": "pending artifact-specific review",
+    "clinical_use": false
+  },
+  {
+    "id": "API-EPMC",
+    "title": "Europe PMC REST API",
+    "kind": "tool",
+    "urls": [
+      "https://dev.europepmc.org/RestfulWebService"
+    ],
+    "tags": [
+      "research"
+    ],
+    "note": "Metadata automation, permitted OA text only; future ingestion.",
+    "related_source_ids": [],
+    "origin": "initial targeted web search",
+    "status": "located",
+    "reviewed_on": "2026-12-11",
+    "rights": "pending artifact-specific review",
+    "clinical_use": false
+  },
+  {
+    "id": "API-NCBI",
+    "title": "NCBI APIs and E-utilities",
+    "kind": "tool",
+    "urls": [
+      "https://ncbi.nlm.nih.gov/home/develop/api/"
+    ],
+    "tags": [
+      "research"
+    ],
+    "note": "Metadata/identifier normalization; obey terms and limits.",
+    "related_source_ids": [],
+    "origin": "initial targeted web search",
+    "status": "located",
+    "reviewed_on": "2026-12-11",
+    "rights": "pending artifact-specific review",
+    "clinical_use": false
+  },
+  {
+    "id": "API-PMC",
+    "title": "PMC permitted automated retrieval services",
+    "kind": "tool",
+    "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/tools/developers/"
+    ],
+    "tags": [
+      "research"
+    ],
+    "note": "Use sanctioned APIs, not bulk scraping; retain license per article.",
+    "related_source_ids": [],
+    "origin": "initial targeted web search",
+    "status": "located",
+    "reviewed_on": "2026-12-11",
+    "rights": "pending artifact-specific review",
+    "clinical_use": false
+  },
+  {
+    "id": "PRODUCT-UCONN",
+    "title": "Goldenson Center Healthy Life Expectancy Calculator",
+    "kind": "product_reference",
+    "urls": [
+      "https://apps.goldensoncenter.uconn.edu/HLEC/"
+    ],
+    "tags": [
+      "healthspan",
+      "UX"
+    ],
+    "note": "Interface reference only; method, license and validation not assessed.",
+    "related_source_ids": [],
+    "origin": "initial targeted web search",
+    "status": "located",
+    "reviewed_on": "2026-12-11",
+    "rights": "pending artifact-specific review",
+    "clinical_use": false
+  },
+  {
+    "id": "PRODUCT-LONGLEVITY",
+    "title": "Longlevity life expectancy calculator",
+    "kind": "product_reference",
+    "urls": [
+      "https://longlevity.ai/life-expectancy-calculator/"
+    ],
+    "tags": [
+      "healthspan",
+      "UX"
+    ],
+    "note": "Competitor claims not clinical evidence; study how they communicate, do not adopt combined risk arithmetic.",
+    "related_source_ids": [],
+    "origin": "initial targeted web search",
+    "status": "located",
+    "reviewed_on": "2026-12-11",
+    "rights": "pending artifact-specific review",
+    "clinical_use": false
+  }
+]

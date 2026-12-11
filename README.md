@@ -32,3 +32,9 @@ Estado: auditoría interna documentada; revisión independiente y aprobación de
 - [Confrontación y propuesta de resolución](docs/CONFRONTACION_AUDITORIAS.md)
 
 Revisión externa recibida; decisiones y aprobación G0 pendientes. No autoriza desarrollo.
+
+## Biblioteca científica y método de longevidad
+- [Catálogo de investigación reutilizable](research/README.md)
+- [Propuesta matemática](docs/LONGEVIDAD_METODO.md)
+
+Investigación inicial registrada; no se ha aprobado ningún cálculo clínico.

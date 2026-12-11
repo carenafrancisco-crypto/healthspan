@@ -1,0 +1,101 @@
+[
+  {
+    "id": "DS-01",
+    "source_id": "INDEC-2019",
+    "geography": "Argentina",
+    "type": "period_life_table",
+    "access_notes": "abbreviated age, sex, jurisdiction; verify xlsx and terms",
+    "use": "reference population",
+    "downloaded": false,
+    "rights_status": "pending",
+    "clinical_use": false
+  },
+  {
+    "id": "DS-02",
+    "source_id": "AUD-S24",
+    "geography": "Argentina",
+    "type": "cross_sectional",
+    "access_notes": "ENFR 2018, urban ≥5000; weights and design",
+    "use": "distributions; not mortality validation",
+    "downloaded": false,
+    "rights_status": "pending",
+    "clinical_use": false
+  },
+  {
+    "id": "DS-03",
+    "source_id": "AUD-S25",
+    "geography": "Argentina",
+    "type": "aggregate",
+    "access_notes": "DEIS deaths by age/sex/cause; verify license",
+    "use": "population mortality",
+    "downloaded": false,
+    "rights_status": "pending",
+    "clinical_use": false
+  },
+  {
+    "id": "DS-04",
+    "source_id": "NHANES-LMF",
+    "geography": "US",
+    "type": "linked_followup",
+    "access_notes": "eligibility, survey design, mortality censoring; download pending",
+    "use": "research replication; not Argentina validation",
+    "downloaded": false,
+    "rights_status": "pending",
+    "clinical_use": false
+  },
+  {
+    "id": "DS-05",
+    "source_id": "NHANES",
+    "geography": "US",
+    "type": "survey",
+    "access_notes": "cycle and units; linkage via official identifiers",
+    "use": "predictors",
+    "downloaded": false,
+    "rights_status": "pending",
+    "clinical_use": false
+  },
+  {
+    "id": "DS-06",
+    "source_id": "GATEWAY",
+    "geography": "international",
+    "type": "longitudinal",
+    "access_notes": "HRS family including regional ELSI/MHAS; access per study",
+    "use": "functional/cognitive outcomes",
+    "downloaded": false,
+    "rights_status": "pending",
+    "clinical_use": false
+  },
+  {
+    "id": "DS-07",
+    "source_id": "UKB-ACCESS",
+    "geography": "UK",
+    "type": "longitudinal",
+    "access_notes": "controlled access; paused applications as observed",
+    "use": "future research only",
+    "downloaded": false,
+    "rights_status": "pending",
+    "clinical_use": false
+  },
+  {
+    "id": "DS-08",
+    "source_id": "AUD-S26",
+    "geography": "Southern Cone",
+    "type": "longitudinal_candidate",
+    "access_notes": "CESCAS access unconfirmed",
+    "use": "potential external validation",
+    "downloaded": false,
+    "rights_status": "pending",
+    "clinical_use": false
+  },
+  {
+    "id": "DS-09",
+    "source_id": "GBD-2023",
+    "geography": "global",
+    "type": "modeled_aggregate",
+    "access_notes": "review mediation supplements and IHME rights",
+    "use": "population comparative risk",
+    "downloaded": false,
+    "rights_status": "pending",
+    "clinical_use": false
+  }
+]

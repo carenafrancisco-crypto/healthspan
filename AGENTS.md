@@ -9,3 +9,5 @@ Leer README y docs/DECISIONES.md antes de trabajar. Registrar propuestas, cambio
 - Coordinar con otros agentes mediante documentación y commits trazables; no sobrescribir trabajo ajeno. No cambiar licencia ni publicar servicios sin autorización.
 
 Antes de crear componentes, leer AUDITORIA, ESPECIFICACION, VALIDACION, SEGURIDAD y REUTILIZACION. Buscar alternativas existentes, revisar derechos comerciales y registrar decisión de adoptar/adaptar/referencia/descartar. No copiar código/modelos/datasets sin permisos. G0 pendiente: auditoría independiente y aprobación del dueño; no comenzar código hasta entonces. No tratar contraste de predicción como efecto causal, ni datos sintéticos como validación.
+
+Antes de buscar, consultar research/README.md, sources.json y searches.json. Registrar hallazgos, fuentes primarias, derechos, resultados negativos, solapamientos y decisiones; reutilizar IDs, no duplicar estudios. No marcar clínicamente utilizable sin gates. No almacenar datos de personas ni textos protegidos completos. Mantener catálogo y backlog al terminar cada investigación.

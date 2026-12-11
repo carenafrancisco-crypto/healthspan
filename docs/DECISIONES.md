@@ -17,3 +17,6 @@ Diseñar alternativas visuales y estudiar modelos conjuntos de mortalidad y espe
 
 ## Auditoría interna — 2026-12-11
 El propietario pidió auditar antes de desarrollar, corregir documentación, aprender de estudios y proyectos similares, priorizar reutilización abierta y solicitar revisión independiente. Se incorpora AUDITORIA y documentos operativos complementarios. Pendientes: revisión externa, diseño final, alcance exacto, licencias, selección y validación de modelos, clasificación regulatoria. No se autorizó código. Propuestas de arquitectura y MVP sujetas a aprobación; ver gates en VALIDACION.
+
+## Biblioteca científica — 2026-12-11
+Propietario solicita sistema de datos acumulativo, barrida global inicial y registro de fuentes para ahorrar búsquedas futuras. Se crea catálogo JSON versionado en research/ y propuesta LONGEVIDAD_METODO. Se mantiene alcance científico y UI modular; no se autoriza código clínico ni se considera cerrada la validación. Prioridades propuestas P0–P2, abiertas a revisión.

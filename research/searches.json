@@ -1,0 +1,88 @@
+[
+  {
+    "id": "SEARCH-001",
+    "date": "2026-12-11",
+    "query": "personalized life expectancy NHANES life table short-term mortality odds; Argentina sitting physical inactivity healthy life expectancy; mortality multivariable",
+    "result_ids": [
+      "LIFE-2024",
+      "AR-PA-2025",
+      "AR-PA-2022",
+      "LIFE-LI-2018"
+    ],
+    "status": "exploratory",
+    "limitations": "Search engines, not systematic; no exact clinical model admitted."
+  },
+  {
+    "id": "SEARCH-002",
+    "date": "2026-12-11",
+    "query": "INDEC mortality tables 2019 census 2022; CDC NHANES public linked mortality; Gateway global aging; UK Biobank access; GBD mediation",
+    "result_ids": [
+      "INDEC-2019",
+      "NHANES-LMF",
+      "GATEWAY",
+      "UKB-ACCESS",
+      "GBD-2023"
+    ],
+    "status": "exploratory",
+    "limitations": "No datasets downloaded; no terms cleared."
+  },
+  {
+    "id": "SEARCH-003",
+    "date": "2026-12-11",
+    "query": "aerobic strength exercise dose-response joint sedentary time CRF grip load carriage; smoking cessation; sleep; social relationships",
+    "result_ids": [
+      "EX-GARCIA",
+      "EX-MOMMA",
+      "EX-JOINT",
+      "EX-SED",
+      "EX-SED-JOINT",
+      "EX-CRF",
+      "EX-CRF-BMI",
+      "EX-GRIP",
+      "EX-RUCK",
+      "TOB-JHA",
+      "TOB-CHO",
+      "SOC-HOLT",
+      "SLEEP-REG",
+      "SLEEP-DOSE"
+    ],
+    "status": "exploratory",
+    "limitations": "Overlap and numerical extraction pending."
+  },
+  {
+    "id": "SEARCH-004",
+    "date": "2026-12-11",
+    "query": "mindfulness cognition EEG immunity; sauna fitness; cold immersion hypertrophy; dementia prevention FINGER; BMI; BP lowering; sexual desire older adults",
+    "result_ids": [
+      "MED-COG",
+      "MED-EEG",
+      "MED-IMM",
+      "SAUNA",
+      "SAUNA-CRF",
+      "COLD",
+      "COLD-RT",
+      "COG-LANCET",
+      "COG-FINGER",
+      "BMI-GLOBAL",
+      "BP-BPLTTC",
+      "SEX-ELSA",
+      "SEX-ANDRO"
+    ],
+    "status": "exploratory",
+    "limitations": "No validated open-awareness score or individual libido curve located in this pass; not evidence of absence."
+  },
+  {
+    "id": "SEARCH-005",
+    "date": "2026-12-11",
+    "query": "Europe PMC API NCBI E-utilities PMC automated retrieval; longevity calculators",
+    "result_ids": [
+      "API-EPMC",
+      "API-NCBI",
+      "API-PMC",
+      "PRODUCT-UCONN",
+      "PRODUCT-LONGLEVITY"
+    ],
+    "status": "exploratory",
+    "limitations": "No automation configured; competitor methodology not verified."
+  }
+]
