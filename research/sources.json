@@ -11,7 +11,14 @@
     "status": "inherited_from_audit",
     "rights": "see audit; verify individual artifact",
     "reviewed_on": "2026-12-11",
-    "clinical_use": false
+    "clinical_use": false,
+    "reproduction_artifacts": [
+      "https://doi.org/10.1371/journal.pmed.1002082.s006",
+      "https://doi.org/10.1371/journal.pmed.1002082.s012",
+      "https://doi.org/10.1371/journal.pmed.1002082.s013",
+      "https://doi.org/10.1371/journal.pmed.1002082.s016"
+    ],
+    "reproduction_status": "artifacts_identified_not_reproduced"
   },
   {
     "id": "AUD-S02",
@@ -615,7 +622,14 @@
     "reviewed_on": "2026-12-11",
     "rights": "pending artifact-specific review",
     "clinical_use": false,
-    "verification_note": "Title/subject and selected methods or source landing checked 2026-12-11; no independent extraction approval."
+    "verification_note": "Title/subject and selected methods or source landing checked 2026-12-11; no independent extraction approval.",
+    "reproduction_artifacts": [
+      "https://doi.org/10.1371/journal.pone.0298696.t002",
+      "https://doi.org/10.1371/journal.pone.0298696.t004",
+      "https://doi.org/10.1371/journal.pone.0298696.g003",
+      "https://doi.org/10.1371/journal.pone.0298696.g004"
+    ],
+    "reproduction_status": "artifacts_identified_not_reproduced"
   },
   {
     "id": "AR-PA-2025",
@@ -1526,7 +1540,12 @@
     "status": "methods_results_reviewed",
     "origin": "targeted primary-source followup",
     "reviewed_on": "2026-12-11",
-    "clinical_use": false
+    "clinical_use": false,
+    "reproduction_artifacts": [
+      "https://link.springer.com/article/10.1186/s12963-015-0059-8#Sec18",
+      "https://doi.org/10.1186/s12963-015-0059-8"
+    ],
+    "reproduction_status": "artifacts_identified_not_reproduced"
   },
   {
     "id": "LIFE-JOINT-META",

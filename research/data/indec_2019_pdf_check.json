@@ -1,0 +1,13 @@
+{
+  "source": "https://biblioteca.indec.gob.ar/bases/minde/4si20_41.pdf",
+  "pages": [
+    9,
+    10
+  ],
+  "date": "2026-12-11",
+  "rows": 66,
+  "values_compared": 198,
+  "discrepancies": 0,
+  "method": "Second visual transcription of lx, Tx and ex compared to existing JSON; same assistant, not independent reviewer; CSV not checked.",
+  "clinical_use": false
+}

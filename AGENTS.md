@@ -13,3 +13,5 @@ Antes de crear componentes, leer AUDITORIA, ESPECIFICACION, VALIDACION, SEGURIDA
 Antes de buscar, consultar research/README.md, sources.json y searches.json. Registrar hallazgos, fuentes primarias, derechos, resultados negativos, solapamientos y decisiones; reutilizar IDs, no duplicar estudios. No marcar clínicamente utilizable sin gates. No almacenar datos de personas ni textos protegidos completos. Mantener catálogo y backlog al terminar cada investigación.
 
 Al actualizar research/, ejecutar el control de catálogo (`node research/tools/check_catalog.mjs`) o documentar el bloqueo y revisión equivalente. No resolver advertencias de alias borrando procedencia. No abrir el gate clínico desde el catálogo sin aprobación de validación; no presentar coherencia interna como verificación de fuentes.
+
+Excepción autorizada el 11/12/2026: demo estática con datos ficticios y referencia demográfica documentada, herramientas de investigación y pruebas sintéticas. No autoriza código clínico productivo, datos reales, despliegue ni cierre de G0/G2–G4. Mantener cálculo demográfico separado de pronóstico.

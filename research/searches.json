@@ -100,5 +100,18 @@
     ],
     "status": "targeted_followup",
     "limitations": "No systematic coverage, no all-record bibliographic verification; direct INDEC CSV link not recovered; public tables visually inspected; not a validation study."
+  },
+  {
+    "id": "SEARCH-007",
+    "date": "2026-12-11",
+    "query": "INDEC tablas abreviadas 2019 PDF y CSV; PLOS LIFE-2024 tabla 2/4 y ejemplos; MPoRT S7/S8 y PMML; Lim 2015 Additional files 2 y 3",
+    "result_ids": [
+      "INDEC-TABLE-PDF",
+      "LIFE-2024",
+      "AUD-S01",
+      "LIFE-RISK12-2015"
+    ],
+    "status": "targeted_followup",
+    "limitations": "Suplementos localizados, no extracción completa; CSV no resuelto."
   }
 ]

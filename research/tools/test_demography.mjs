@@ -1,0 +1,5 @@
+import {readFileSync} from 'node:fs';
+import {demographic,calibrateToy} from './demography.mjs';
+function tests(table){let n=0;function ok(v){if(!v)throw Error("test "+n);n++}const a=demographic(table,"male",40,90),b=demographic(table,"male",40,100);ok(a.meanAge===76.8);ok(a.curve[0].survival===1);ok(a.curve.every((x,i)=>i===0||x.survival<=a.curve[i-1].survival));ok(JSON.stringify(a.curve)===JSON.stringify(b.curve));ok(a.goalSurvival===12586/95588);ok(demographic(table,"female",40,91).goalSurvival===null);ok(demographic(table,"male",80,100).horizons[2].death===null);ok(demographic(table,"female",40,90).meanAge===81.9);let caught=false;try{demographic(table,"male",41,90)}catch{caught=true}ok(caught);const c=calibrateToy([-1,0,1],[1,2,1],.12);ok(Math.abs(c.mean-.12)<1e-12);ok(c.risks[0]<c.risks[1]&&c.risks[1]<c.risks[2]);ok(Math.abs(calibrateToy([0,0],[1,1],.2).risks[0]-.2)<1e-12);return n}
+const table=JSON.parse(readFileSync(new URL('../data/indec_2019_national.json',import.meta.url),'utf8'));
+console.log(tests(table)+' tests passed');

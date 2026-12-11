@@ -18,3 +18,6 @@ P0: tabla INDEC, LIFE-2024, MPoRT, SCORE2-LAC/Globorisk-LAC/OMS, ejercicio conju
 
 ## Actualización 2026-12-11 (segunda pasada)
 94 fuentes (incluyen alias y grupos), 10 modelos, 10 fuentes de datos, 7 ideas, 6 búsquedas. El subconjunto de tabla INDEC contiene 66 filas; ver data/ y AVANCE_CIENTIFICO. Control ejecutable y contrato en tools/check_catalog.mjs y CONTRATO.md. Los contadores del párrafo inicial corresponden a la inicialización, no al estado actual.
+
+## Iteración 01
+Fichas de reproducción en model_reproduction.json (3 candidatos, ninguno reproducido); cotejo visual INDEC en data/indec_2019_pdf_check.json; utilidades y pruebas demográficas y calibración sintética en tools/. No añadir resultados clínicos a estimates sin revisión.

@@ -1,0 +1,51 @@
+[
+  {
+    "id": "MOD-LIFE-NHANES",
+    "doi": "10.1371/journal.pone.0298696",
+    "source": "LIFE-2024",
+    "horizon": 2,
+    "method": "Logistic, age/sex, cumulative smoking, BMI, leisure activity, diet, chronic diseases; two interactions. Subsequent period life-table modeling.",
+    "artifacts": [
+      "https://doi.org/10.1371/journal.pone.0298696.t002",
+      "https://doi.org/10.1371/journal.pone.0298696.t004",
+      "https://doi.org/10.1371/journal.pone.0298696.g003",
+      "https://doi.org/10.1371/journal.pone.0298696.g004"
+    ],
+    "benchmark": "Published case A: male age 30, BMI 28.7, no leisure MVPA, diet 20th percentile, remaining LE 41.9; modeled joint contrast +5.6 years. Case B female age 30, smoking 10 pack-years, normal BMI, no leisure MVPA, median diet, remaining LE 44.8; modeled contrast +6.7. NOT causal benchmarks.",
+    "blocker": "Table 2 exact transformation and fixed activity coefficient; US age/sex distributions, disease trajectories, mortality tables; rights and extraction review.",
+    "status": "artifacts_identified_not_reproduced",
+    "clinical_use": false
+  },
+  {
+    "id": "MOD-MPORT",
+    "doi": "10.1371/journal.pmed.1002082",
+    "source": "AUD-S01",
+    "horizon": 5,
+    "method": "Sex-specific multivariable Cox; 1-year survival supplementary formula for period tables, 5-year prediction in validation. Survey weighted calibration for population burden.",
+    "artifacts": [
+      "https://doi.org/10.1371/journal.pmed.1002082.s006",
+      "https://doi.org/10.1371/journal.pmed.1002082.s012",
+      "https://doi.org/10.1371/journal.pmed.1002082.s013",
+      "https://doi.org/10.1371/journal.pmed.1002082.s016"
+    ],
+    "benchmark": "Published coefficients and survival formula identified; require independent numerical profile/reference result before reproduction.",
+    "blocker": "Spline/basis and variable encoding extraction, original calibration, Canadian transport, distinguish article and NC packaged artifacts. Rights review.",
+    "status": "artifacts_identified_not_reproduced",
+    "clinical_use": false
+  },
+  {
+    "id": "MOD-RISK12",
+    "doi": "10.1186/s12963-015-0059-8",
+    "source": "LIFE-RISK12-2015",
+    "horizon": 10,
+    "method": "Cause-specific background mortality under reference exposures, joint multiplicative relative risks with mediation and correlation adjustment; life-table projection.",
+    "artifacts": [
+      "https://link.springer.com/article/10.1186/s12963-015-0059-8#Sec18",
+      "https://doi.org/10.1186/s12963-015-0059-8"
+    ],
+    "benchmark": "Publisher lists Additional file 2 technical appendix and Additional file 3 worked example (35-year-old male). Retrieve exact files and target values.",
+    "blocker": "Appendices not downloaded; cause-specific rates, exposure distribution, RR and mediation tables; rights for inputs separate.",
+    "status": "artifacts_identified_not_reproduced",
+    "clinical_use": false
+  }
+]

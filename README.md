@@ -45,3 +45,10 @@ Investigación inicial registrada; no se ha aprobado ningún cálculo clínico.
 - [Contrato y controles de catálogo](research/CONTRATO.md)
 
 Sin modelos clínicos habilitados; los controles de catálogo no validan pronósticos.
+
+## Iteración 01 — prototipo y ciencia
+- [Demo HTML (descargar y abrir localmente)](prototype/index.html)
+- [Avance y pendientes](docs/ITERACION_01.md)
+- [Fichas de reproducción de mortalidad](research/model_reproduction.json)
+
+Prototipo sintético autorizado para revisión, no desplegado ni habilitado para clínica.

@@ -20,3 +20,6 @@ El propietario pidió auditar antes de desarrollar, corregir documentación, apr
 
 ## Biblioteca científica — 2026-12-11
 Propietario solicita sistema de datos acumulativo, barrida global inicial y registro de fuentes para ahorrar búsquedas futuras. Se crea catálogo JSON versionado en research/ y propuesta LONGEVIDAD_METODO. Se mantiene alcance científico y UI modular; no se autoriza código clínico ni se considera cerrada la validación. Prioridades propuestas P0–P2, abiertas a revisión.
+
+## Iteración 01
+El propietario autorizó continuar con reproducción científica experimental y prototipo visual. Se registra excepción acotada para demo estática y cálculos demográficos/de juguete; no se autoriza uso clínico ni publicación. Diseño editorial inicial pendiente de revisión visual. Ver ITERACION_01.
