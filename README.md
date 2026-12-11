@@ -26,3 +26,9 @@ Repositorio público: nunca almacenar datos reales de pacientes, secretos ni inf
 - [Prompt de auditoría externa](docs/PROMPT_AUDITOR_EXTERNO.md)
 
 Estado: auditoría interna documentada; revisión independiente y aprobación del propietario pendientes. No iniciar implementación todavía.
+
+## Revisión independiente recibida
+- [Informe externo completo (22 hallazgos)](docs/AUDITORIA_EXTERNA_2026-12-11.md)
+- [Confrontación y propuesta de resolución](docs/CONFRONTACION_AUDITORIAS.md)
+
+Revisión externa recibida; decisiones y aprobación G0 pendientes. No autoriza desarrollo.
