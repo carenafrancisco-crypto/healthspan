@@ -52,3 +52,9 @@ Sin modelos clínicos habilitados; los controles de catálogo no validan pronós
 - [Fichas de reproducción de mortalidad](research/model_reproduction.json)
 
 Prototipo sintético autorizado para revisión, no desplegado ni habilitado para clínica.
+
+## Iteración 02 — ciencia
+- [Extracción y bloqueos](docs/ITERACION_02_CIENCIA.md)
+- [Parámetros publicados de LIFE-2024](research/parameters/life2024_table2.json)
+
+Investigación, sin predicción clínica autorizada.

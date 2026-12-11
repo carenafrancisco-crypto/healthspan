@@ -14,7 +14,8 @@
       "LIFE-JOINT-META",
       "INDEC-TABLE-PDF",
       "LIFE-CVH",
-      "NHANES-LMF-DIRECT"
+      "NHANES-LMF-DIRECT",
+      "MOD-PREMPORT-SRC"
     ],
     "status": "open",
     "next": "PICO/PECO específico, búsqueda sistemática, extracción y revisión; no inferir efecto combinado de catálogo."
@@ -45,7 +46,11 @@
       "EX-JOINT",
       "EX-SED-JOINT",
       "EX-RUCK",
-      "EX-VOLUME-INTENSITY"
+      "EX-VOLUME-INTENSITY",
+      "EX-JOINT-2020",
+      "EX-SUB-2016",
+      "EX-INTENSITY-2026",
+      "EX-JOINT-2026"
     ],
     "status": "open",
     "next": "PICO/PECO específico, búsqueda sistemática, extracción y revisión; no inferir efecto combinado de catálogo."

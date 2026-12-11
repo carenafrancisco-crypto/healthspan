@@ -21,3 +21,6 @@ P0: tabla INDEC, LIFE-2024, MPoRT, SCORE2-LAC/Globorisk-LAC/OMS, ejercicio conju
 
 ## Iteración 01
 Fichas de reproducción en model_reproduction.json (3 candidatos, ninguno reproducido); cotejo visual INDEC en data/indec_2019_pdf_check.json; utilidades y pruebas demográficas y calibración sintética en tools/. No añadir resultados clínicos a estimates sin revisión.
+
+## Iteración 02 — ciencia
+14 coeficientes publicados en parameters/, predictor lineal codificado y pruebas en tools/. Diez nuevas estimaciones de ejercicio, pendientes de revisión. No interpretar como efectos causales.

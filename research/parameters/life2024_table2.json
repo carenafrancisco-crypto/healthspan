@@ -1,0 +1,97 @@
+{
+  "id": "PARAM-LIFE-2024-T2",
+  "source_id": "LIFE-2024",
+  "doi": "10.1371/journal.pone.0298696.t002",
+  "locator": "Table 2, PMC10939220",
+  "license": "CC BY (article; attribute Jackowska et al. 2024; third-party inputs separately)",
+  "status": "extracted_pending_independent_review",
+  "clinical_use": false,
+  "endpoint": "two_year_all_cause_mortality_log_odds",
+  "terms": [
+    {
+      "term": "intercept",
+      "beta": -10.6913,
+      "se": 1.7029,
+      "fixed": false
+    },
+    {
+      "term": "age_minus_20",
+      "beta": 0.1337,
+      "se": 0.0285,
+      "fixed": false
+    },
+    {
+      "term": "male_indicator",
+      "beta": 1.4898,
+      "se": 0.3575,
+      "fixed": false
+    },
+    {
+      "term": "smoking_transformed",
+      "beta": 0.0261,
+      "se": 0.0047,
+      "fixed": false
+    },
+    {
+      "term": "bmi_transformed",
+      "beta": 0.066,
+      "se": 0.0299,
+      "fixed": false
+    },
+    {
+      "term": "activity_transformed",
+      "beta": -0.1,
+      "se": null,
+      "fixed": true
+    },
+    {
+      "term": "diet_score",
+      "beta": -0.0234,
+      "se": 0.0079,
+      "fixed": false
+    },
+    {
+      "term": "diabetes_history",
+      "beta": 0.4526,
+      "se": 0.1036,
+      "fixed": false
+    },
+    {
+      "term": "irregular_pulse",
+      "beta": 0.4581,
+      "se": 0.1826,
+      "fixed": false
+    },
+    {
+      "term": "coronary_history",
+      "beta": 0.6094,
+      "se": 0.1279,
+      "fixed": false
+    },
+    {
+      "term": "stroke_history",
+      "beta": 0.7654,
+      "se": 0.1247,
+      "fixed": false
+    },
+    {
+      "term": "cancer_history",
+      "beta": 1.1049,
+      "se": 0.1897,
+      "fixed": false
+    },
+    {
+      "term": "age_sex_interaction",
+      "beta": -0.024,
+      "se": 0.007,
+      "fixed": false
+    },
+    {
+      "term": "age_bmi_interaction",
+      "beta": -0.0011,
+      "se": 0.0005,
+      "fixed": false
+    }
+  ],
+  "notes": "Only algebra on transformed design matrix. Authors use odds ratios to adjust life tables, not logistic intercept to predict absolute individual risk. Exact raw transforms, age/sex reference distribution, future trajectories, disease incidence and original benchmarks missing. Rounded coefficients; no covariance matrix."
+}

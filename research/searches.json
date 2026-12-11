@@ -113,5 +113,25 @@
     ],
     "status": "targeted_followup",
     "limitations": "Suplementos localizados, no extracción completa; CSV no resuelto."
+  },
+  {
+    "id": "SEARCH-008",
+    "date": "2026-12-11",
+    "query": "Jackowska 2024 Table 2 exact coefficients; MPoRT S7 S8 supplements; Lim additional files; joint aerobic resistance, isotemporal substitution and intensity-specific mortality",
+    "result_ids": [
+      "LIFE-2024",
+      "AUD-S01",
+      "LIFE-RISK12-2015",
+      "EX-GARCIA",
+      "EX-MOMMA",
+      "EX-SED-JOINT",
+      "EX-JOINT-2020",
+      "EX-SUB-2016",
+      "EX-INTENSITY-2026",
+      "EX-JOINT-2026",
+      "MOD-PREMPORT-SRC"
+    ],
+    "status": "targeted_followup",
+    "limitations": "Extracted table 2 and 10 abstract estimates, no second reviewer; MPoRT and Lim supplementary files inaccessible; no complete clinical model reproduced."
   }
 ]

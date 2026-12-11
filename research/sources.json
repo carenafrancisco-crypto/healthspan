@@ -1659,5 +1659,80 @@
     "origin": "targeted primary-source followup",
     "reviewed_on": "2026-12-11",
     "clinical_use": false
+  },
+  {
+    "id": "EX-JOINT-2020",
+    "title": "Recommended physical activity and all cause and cause specific mortality in US adults: prospective cohort study",
+    "kind": "study",
+    "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/32611588/"
+    ],
+    "pmid": "32611588",
+    "status": "abstract_checked",
+    "rights": "pending artifact-specific review",
+    "origin": "targeted primary-source followup",
+    "reviewed_on": "2026-12-11",
+    "note": "NHIS 1997–2014 linked to NDI; median follow-up 8.75 years; strength only, aerobic only, both vs neither; cohort overlaps EX-JOINT (NHIS).",
+    "clinical_use": false
+  },
+  {
+    "id": "EX-SUB-2016",
+    "title": "Replacing Sedentary Time with Physical Activity in Relation to Mortality",
+    "kind": "study",
+    "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/26918559/"
+    ],
+    "pmid": "26918559",
+    "status": "abstract_checked",
+    "rights": "pending artifact-specific review",
+    "origin": "targeted primary-source followup",
+    "reviewed_on": "2026-12-11",
+    "note": "Isotemporal substitution observational; daily 30 min; exact cohort details pending full text.",
+    "clinical_use": false
+  },
+  {
+    "id": "EX-INTENSITY-2026",
+    "title": "Intensity-specific physical activity and mortality in 147,414 adults: a pooled accelerometer analysis",
+    "kind": "study",
+    "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/42745313/"
+    ],
+    "pmid": "42745313",
+    "status": "abstract_checked",
+    "rights": "pending artifact-specific review",
+    "origin": "targeted primary-source followup",
+    "reviewed_on": "2026-12-11",
+    "note": "Device-based pooled cohort; 150 min/week moderate vs no activity; full text and overlap pending.",
+    "clinical_use": false
+  },
+  {
+    "id": "EX-JOINT-2026",
+    "title": "Long-term resistance training with all-cause and cause-specific mortality: assessing dose-response and joint associations with aerobic physical activity",
+    "kind": "study",
+    "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/42230125/"
+    ],
+    "pmid": "42230125",
+    "status": "abstract_checked",
+    "rights": "pending artifact-specific review",
+    "origin": "targeted primary-source followup",
+    "reviewed_on": "2026-12-11",
+    "note": "NHS, NHS II, HPFS; repeated exposure; overlap with LIFE-LI-2018; joint associations not prescription.",
+    "clinical_use": false
+  },
+  {
+    "id": "MOD-PREMPORT-SRC",
+    "title": "Development and validation of a population-based risk algorithm for premature mortality in Canada: the Premature Mortality Population Risk Tool (PreMPoRT)",
+    "kind": "study",
+    "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11816297/"
+    ],
+    "pmid": null,
+    "status": "abstract_checked",
+    "rights": "pending artifact-specific review",
+    "origin": "targeted primary-source followup",
+    "reviewed_on": "2026-12-11",
+    "note": "Premature mortality endpoint differs from lifetime all-cause mortality; full model extraction and rights pending.",
+    "clinical_use": false
   }
 ]
