@@ -1,0 +1,16 @@
+# Registro de decisiones
+2026-12-11 — Fase inicial.
+## Acordado
+- Repositorio público para diseño e investigación, sin datos clínicos reales. Trabajar desde chat con GitHub, sin depender exclusivamente de Codex.
+- Producto independiente integrable en historia clínica, con opción de acceso público y comercialización futura.
+- No empezar implementación hasta avanzar en diseño conceptual, científico y visual.
+- Objetivos de longevidad y calidad funcional, supervivencia a múltiples horizontes, edad objetivo modificable.
+- Factores de riesgo pueden perjudicar y los protectores favorecer; el tabaquismo no equivale a un simple cero. Examinar combinación e interacción de factores con evidencia.
+- Dashboard distintivo, no genérico; agenda, biomarcadores, escenarios, trayectorias de futuro y resultados cognitivos/sexuales.
+## Propuestas no cerradas
+- Paleta, identidad de marca, layout exacto y tipo de gráficos; barras divergentes solo si las magnitudes son comparables.
+- Modelos matemáticos candidatos, selección de endpoints iniciales, métodos de calibración y causalidad.
+- API/FHIR, tecnología, almacenamiento privado, licencias, modalidad comercial.
+- No se ha aprobado un score global ni un cálculo de edad biológica.
+## Próximo trabajo
+Diseñar alternativas visuales y estudiar modelos conjuntos de mortalidad y esperanza de vida. Acordar estructura de evidencia y definir cómo mostrar incertidumbre y resultados no estimables. No hay investigación sistemática ni validación clínica completadas.
