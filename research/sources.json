@@ -1734,5 +1734,20 @@
     "reviewed_on": "2026-12-11",
     "note": "Premature mortality endpoint differs from lifetime all-cause mortality; full model extraction and rights pending.",
     "clinical_use": false
+  },
+  {
+    "id": "MPORT-UPSTREAM",
+    "title": "Big Life Lab predictive algorithms — MPoRT primary machine-readable artifacts",
+    "kind": "tool",
+    "urls": [
+      "https://github.com/Big-Life-Lab/predictive-algorithms/tree/master/MPoRT",
+      "https://big-life-lab.github.io/pbl-calculator-engine-docs/algorithms/mport.html"
+    ],
+    "origin": "author repository inspection",
+    "status": "artifacts_inspected",
+    "rights": "CC BY-NC-SA 4.0 per repository; commercial authorization required; no source files copied",
+    "reviewed_on": "2026-12-11",
+    "clinical_use": false,
+    "note": "MPoRTv1.1 XML files read: male blob 69b039f48afa034be8d60d6f3f18f80f7810c731 (69 PCell elements), female blob df9a2e25d8925100a504c562a05beb066bf0014f (65 PCell elements). Both headers say Female V1.2.5; verify mapping against original S8 and source release. Validation CSV and mean-reference CSV are Git LFS pointers, not actual data read. v1 R/PMML and calibration files also located. README describes five-year prediction and separate life table calculations."
   }
 ]

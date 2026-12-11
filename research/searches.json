@@ -133,5 +133,18 @@
     ],
     "status": "targeted_followup",
     "limitations": "Extracted table 2 and 10 abstract estimates, no second reviewer; MPoRT and Lim supplementary files inaccessible; no complete clinical model reproduced."
+  },
+  {
+    "id": "SEARCH-009",
+    "date": "2026-12-11",
+    "query": "MPoRT S7 S8 original PLOS DOI, Big-Life-Lab MPoRT XML R LFS, Lim appendix B/C Springer PMC Europe PMC Dartmouth, Jackowska Methods/Table 2 footnotes",
+    "result_ids": [
+      "AUD-S01",
+      "LIFE-2024",
+      "LIFE-RISK12-2015",
+      "MPORT-UPSTREAM"
+    ],
+    "status": "targeted_followup",
+    "limitations": "Original supplements not recovered; upstream MPoRT XML read; LFS pointer files only; no raw clinical prediction reproduced."
   }
 ]

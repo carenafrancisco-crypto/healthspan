@@ -64,3 +64,9 @@ Investigación, sin predicción clínica autorizada.
 - [Consultas por las 16 áreas](research/queries.json)
 
 Importador manual con API simulada probada, sin cron ni admisión automática de resultados.
+
+## Recuperación alternativa de modelos
+- [Fuentes, bloqueos y deducciones verificables](docs/RECUPERACION_MODELOS_2026-12-11.md)
+- [Registro de inferencias](research/inferences.json)
+
+No se han reproducido modelos clínicos completos.

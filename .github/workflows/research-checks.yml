@@ -23,6 +23,7 @@ jobs:
           node research/tools/test_demography.mjs
           node research/tools/test_life2024.mjs
           node research/tools/test_ingestion.mjs
+          node research/tools/test_inference_math.mjs
   metadata-api-smoke:
     runs-on: ubuntu-latest
     timeout-minutes: 5

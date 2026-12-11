@@ -1,0 +1,34 @@
+[
+  {
+    "id": "INF-001",
+    "source_id": "LIFE-RISK12-2015",
+    "status": "derived_exact",
+    "formula": "m0=marginal_rate/weighted_mean_joint_RR",
+    "conditions": "Same cause, age, sex, exposure distribution and joint RR corrected for mediation; rate not probability",
+    "clinical_use": false
+  },
+  {
+    "id": "INF-002",
+    "source_id": "LIFE-2024",
+    "status": "inferred_conditional",
+    "formula": "packYears*365/1000*max(0,1-yearsQuit/25)",
+    "conditions": "20-cigarette packs, 365 days/year, before winsorizing; authors' linear attenuation model",
+    "clinical_use": false
+  },
+  {
+    "id": "INF-003",
+    "source_id": "LIFE-2024",
+    "status": "derived_exact",
+    "formula": "q_adj=OR*q_ref/(1-q_ref+OR*q_ref)",
+    "conditions": "Same two-year endpoint, valid reference-specific OR and probability",
+    "clinical_use": false
+  },
+  {
+    "id": "INF-004",
+    "source_id": "LIFE-RISK12-2015",
+    "status": "hypothesis",
+    "formula": "q_k=(1-exp(-sum(hazard)*dt))*hazard_k/sum(hazard)",
+    "conditions": "Piecewise constant cause hazards; proposed implementation not confirmed original",
+    "clinical_use": false
+  }
+]

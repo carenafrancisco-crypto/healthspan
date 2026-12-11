@@ -12,7 +12,7 @@
       "https://doi.org/10.1371/journal.pone.0298696.g004"
     ],
     "benchmark": "Published case A: male age 30, BMI 28.7, no leisure MVPA, diet 20th percentile, remaining LE 41.9; modeled joint contrast +5.6 years. Case B female age 30, smoking 10 pack-years, normal BMI, no leisure MVPA, median diet, remaining LE 44.8; modeled contrast +6.7. NOT causal benchmarks.",
-    "blocker": "Exact raw transforms, reference distributions, projected disease and exposure trajectories, original benchmark reproduction and independent review. Do not output absolute risks from intercept.",
+    "blocker": "Smoking transformation partly reconstructed from explicit 25-year linear attenuation; proprietary diet score, exact BMI function and activity log offset/base, winsorization, reference distributions, chronic disease transitions and age cap missing. Verify before raw predictor or life table reproduction.",
     "status": "encoded_linear_predictor_tested_not_full_model",
     "clinical_use": false,
     "parameters_file": "research/parameters/life2024_table2.json"
@@ -30,10 +30,11 @@
       "https://doi.org/10.1371/journal.pmed.1002082.s016"
     ],
     "benchmark": "Published coefficients and survival formula identified; require independent numerical profile/reference result before reproduction.",
-    "blocker": "Spline/basis and variable encoding extraction, original calibration, Canadian transport, distinguish article and NC packaged artifacts. Rights review.",
+    "blocker": "Resolve versions and male XML header; retrieve actual LFS files, verify S7/S8 and rights; no commercial integration of NC files.",
     "status": "artifacts_identified_not_reproduced",
     "clinical_use": false,
-    "retrieval_status": "S7 and S8 links confirmed; direct supplementary files inaccessible in current web tool."
+    "retrieval_status": "Alternative upstream XML models read; original S7/S8 still inaccessible; LFS reference/validation data unavailable in text fetch; version and sex-header discrepancy requires resolution.",
+    "alternative_source_id": "MPORT-UPSTREAM"
   },
   {
     "id": "MOD-RISK12",
@@ -51,6 +52,6 @@
     "blocker": "Appendices not downloaded; cause-specific rates, exposure distribution, RR and mediation tables; rights for inputs separate.",
     "status": "artifacts_identified_not_reproduced",
     "clinical_use": false,
-    "retrieval_status": "Additional files 2 and 3 links confirmed; DOCX retrieval failed."
+    "retrieval_status": "Original article accessible; editor DOCX links and Europe PMC supplementary archive inaccessible in web reader. Container DNS blocked PMC, PLOS and Europe PMC direct download; university repository found main article only. Main text gives enough for PAF algebra, not full risk-factor matrix."
   }
 ]
