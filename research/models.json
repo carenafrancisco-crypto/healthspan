@@ -115,5 +115,18 @@
     "parameters": null,
     "validation": null,
     "clinical_use": false
+  },
+  {
+    "id": "MOD-RISK12",
+    "source_id": "LIFE-RISK12-2015",
+    "outcome": "all-cause mortality; remaining life expectancy",
+    "horizon_years": 10,
+    "population": "US adults ≥30",
+    "limitations": "2010 inputs, cause-specific relative risks assumed constant in future; calibration in Argentina unknown; supplement rights and current effects pending.",
+    "status": "research_priority",
+    "version": "2015 publication",
+    "parameters": null,
+    "validation": "published out-of-sample US cohort; not reproduced",
+    "clinical_use": false
   }
 ]

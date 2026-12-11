@@ -1,0 +1,102 @@
+{
+  "source_id": "INDEC-TABLE-PDF",
+  "table_id": "LIFE-AR-2019-NATIONAL",
+  "kind": "demographic_reference",
+  "method": "1-lx(a+t)/lx(a); rounded published ex added to age; exact table ages only",
+  "clinical_use": false,
+  "results": [
+    {
+      "sex": "female",
+      "age": 40,
+      "mean_age": 81.9,
+      "risks": [
+        {
+          "years": 10,
+          "death_risk": 0.018931849448676652
+        },
+        {
+          "years": 20,
+          "death_risk": 0.06104597441530979
+        },
+        {
+          "years": 30,
+          "death_risk": 0.15945257797581158
+        },
+        {
+          "years": 40,
+          "death_risk": 0.3763372415350814
+        },
+        {
+          "years": 50,
+          "death_risk": 0.7294614073632986
+        },
+        {
+          "years": 60,
+          "death_risk": 0.9660376583643047
+        }
+      ]
+    },
+    {
+      "sex": "male",
+      "age": 40,
+      "mean_age": 76.8,
+      "risks": [
+        {
+          "years": 10,
+          "death_risk": 0.02911453320500479
+        },
+        {
+          "years": 20,
+          "death_risk": 0.10136209566054322
+        },
+        {
+          "years": 30,
+          "death_risk": 0.26694773402519145
+        },
+        {
+          "years": 40,
+          "death_risk": 0.5598401472988241
+        },
+        {
+          "years": 50,
+          "death_risk": 0.8683307528141608
+        },
+        {
+          "years": 60,
+          "death_risk": 0.9898836674059506
+        }
+      ]
+    },
+    {
+      "sex": "all",
+      "age": 40,
+      "mean_age": 79.3,
+      "risks": [
+        {
+          "years": 10,
+          "death_risk": 0.02410000725591621
+        },
+        {
+          "years": 20,
+          "death_risk": 0.08150466970033066
+        },
+        {
+          "years": 30,
+          "death_risk": 0.2140080644325355
+        },
+        {
+          "years": 40,
+          "death_risk": 0.46946814134524684
+        },
+        {
+          "years": 50,
+          "death_risk": 0.7999336601950805
+        },
+        {
+          "years": 60,
+          "death_risk": 0.9781389611601173
+        }
+      ]
+    }
+  ]
+}

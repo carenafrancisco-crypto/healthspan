@@ -84,5 +84,21 @@
     ],
     "status": "exploratory",
     "limitations": "No automation configured; competitor methodology not verified."
+  },
+  {
+    "id": "SEARCH-006",
+    "date": "2026-12-11",
+    "query": "INDEC tablas abreviadas 2019 nacional; NHANES linked mortality directory; validation new predictive risk model 12 risks; combined lifestyle meta-analysis; social determinants; cardiovascular health life expectancy; physical activity volume intensity",
+    "result_ids": [
+      "LIFE-RISK12-2015",
+      "LIFE-JOINT-META",
+      "LIFE-SDOH",
+      "LIFE-CVH",
+      "EX-VOLUME-INTENSITY",
+      "INDEC-TABLE-PDF",
+      "NHANES-LMF-DIRECT"
+    ],
+    "status": "targeted_followup",
+    "limitations": "No systematic coverage, no all-record bibliographic verification; direct INDEC CSV link not recovered; public tables visually inspected; not a validation study."
   }
 ]

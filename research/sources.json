@@ -599,7 +599,7 @@
   },
   {
     "id": "LIFE-2024",
-    "title": "Effects of lifestyle-related risk factors on life expectancy: A comprehensive model",
+    "title": "Effects of lifestyle-related risk factors on life expectancy: A comprehensive model for use in early prevention of premature mortality from noncommunicable diseases",
     "kind": "study",
     "urls": [
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC10939220/"
@@ -611,14 +611,15 @@
     "note": "NHANES 1999–2014, 38,481 adults ≥20; short-term logistic OR and period life table; examine adjustment around average profile versus population marginal calibration; synthetic cohort not individual long-term validation.",
     "related_source_ids": [],
     "origin": "initial targeted web search",
-    "status": "located",
+    "status": "methods_results_reviewed",
     "reviewed_on": "2026-12-11",
     "rights": "pending artifact-specific review",
-    "clinical_use": false
+    "clinical_use": false,
+    "verification_note": "Title/subject and selected methods or source landing checked 2026-12-11; no independent extraction approval."
   },
   {
     "id": "AR-PA-2025",
-    "title": "Comparative risk assessment of sitting and physical inactivity in Argentina",
+    "title": "Comparative risk assessment modeling of cardiovascular and all-cause burden attributable to sitting time and physical inactivity: evidence from Argentina",
     "kind": "study",
     "urls": [
       "https://pubmed.ncbi.nlm.nih.gov/39566959/"
@@ -631,14 +632,15 @@
     "note": "Population counterfactuals, PIF and HALE; not individual prediction.",
     "related_source_ids": [],
     "origin": "initial targeted web search",
-    "status": "located",
+    "status": "metadata_checked",
     "reviewed_on": "2026-12-11",
     "rights": "pending artifact-specific review",
-    "clinical_use": false
+    "clinical_use": false,
+    "verification_note": "Title/subject and selected methods or source landing checked 2026-12-11; no independent extraction approval."
   },
   {
     "id": "AR-PA-2022",
-    "title": "Counterfactual physical activity, mortality and life expectancy in Argentina",
+    "title": "Temporal and Spatial Trends From Counterfactual Scenarios of Physical Activity on Mortality, Years of Life Lost, and Life Expectancy Due to Noncommunicable Diseases in Argentina",
     "kind": "study",
     "urls": [
       "https://pubmed.ncbi.nlm.nih.gov/35259725/"
@@ -651,10 +653,11 @@
     "note": "Cause-eliminated life tables, historical population burden.",
     "related_source_ids": [],
     "origin": "initial targeted web search",
-    "status": "located",
+    "status": "metadata_checked",
     "reviewed_on": "2026-12-11",
     "rights": "pending artifact-specific review",
-    "clinical_use": false
+    "clinical_use": false,
+    "verification_note": "Title/subject and selected methods or source landing checked 2026-12-11; no independent extraction approval."
   },
   {
     "id": "AR-SIT-2023",
@@ -731,10 +734,11 @@
       "AUD-S23"
     ],
     "origin": "initial targeted web search",
-    "status": "located",
+    "status": "metadata_checked",
     "reviewed_on": "2026-12-11",
     "rights": "pending artifact-specific review",
-    "clinical_use": false
+    "clinical_use": false,
+    "verification_note": "Title/subject and selected methods or source landing checked 2026-12-11; no independent extraction approval."
   },
   {
     "id": "NHANES-LMF",
@@ -750,10 +754,11 @@
     "note": "NHANES 1999–2018 and NHIS; 2019 LMF; eligibility, sampling, follow-up, terms and perturbation details must be reviewed.",
     "related_source_ids": [],
     "origin": "initial targeted web search",
-    "status": "located",
+    "status": "metadata_checked",
     "reviewed_on": "2026-12-11",
     "rights": "pending artifact-specific review",
-    "clinical_use": false
+    "clinical_use": false,
+    "verification_note": "Title/subject and selected methods or source landing checked 2026-12-11; no independent extraction approval."
   },
   {
     "id": "NHANES",
@@ -925,10 +930,11 @@
     "note": "Joint categories; inspect overlapping cohorts before pooling.",
     "related_source_ids": [],
     "origin": "initial targeted web search",
-    "status": "located",
+    "status": "metadata_checked",
     "reviewed_on": "2026-12-11",
     "rights": "pending artifact-specific review",
-    "clinical_use": false
+    "clinical_use": false,
+    "verification_note": "Title/subject and selected methods or source landing checked 2026-12-11; no independent extraction approval."
   },
   {
     "id": "EX-SED",
@@ -1499,6 +1505,140 @@
     "status": "located",
     "reviewed_on": "2026-12-11",
     "rights": "pending artifact-specific review",
+    "clinical_use": false
+  },
+  {
+    "id": "LIFE-RISK12-2015",
+    "title": "Validation of a new predictive risk model: measuring the impact of the major modifiable risks of death for patients and populations",
+    "urls": [
+      "https://doi.org/10.1186/s12963-015-0059-8",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4591717/",
+      "https://pubmed.ncbi.nlm.nih.gov/26435702/"
+    ],
+    "kind": "study",
+    "tags": [
+      "mortality",
+      "methods",
+      "mediation"
+    ],
+    "note": "Age 30+, 12 risks; multiplicative cause-specific relative risks with mediation and correlated exposures, mortality rates and competing-risk life table. NHANES validation 8241 subjects, 696 deaths; AUC 0.84 in each sex, overprediction in highest female risk decile. Constant future relative risk assumption. Prioritize supplement and independent reproduction; old inputs and US transport limit.",
+    "rights": "Article CC BY 4.0 per publisher; supplement and underlying inputs separately pending",
+    "status": "methods_results_reviewed",
+    "origin": "targeted primary-source followup",
+    "reviewed_on": "2026-12-11",
+    "clinical_use": false
+  },
+  {
+    "id": "LIFE-JOINT-META",
+    "title": "Combined lifestyle factors, all-cause mortality and cardiovascular disease: a systematic review and meta-analysis of prospective cohort studies",
+    "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/32892156/",
+      "https://doi.org/10.1136/jech-2020-214050"
+    ],
+    "kind": "study",
+    "tags": [
+      "mortality",
+      "methods"
+    ],
+    "note": "Joint lifestyle categories; assess overlap and exposure definitions before extraction.",
+    "rights": "pending",
+    "status": "abstract_checked",
+    "origin": "targeted primary-source followup",
+    "reviewed_on": "2026-12-11",
+    "clinical_use": false
+  },
+  {
+    "id": "LIFE-SDOH",
+    "title": "Social determinants of health and life expectancy in US adults",
+    "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/41340072/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12781748/"
+    ],
+    "kind": "study",
+    "tags": [
+      "social",
+      "mortality"
+    ],
+    "note": "Employment, income, education and marital status associations; no causal years gained by marriage; separate structural constraints from choices.",
+    "rights": "pending",
+    "status": "abstract_checked",
+    "origin": "targeted primary-source followup",
+    "reviewed_on": "2026-12-11",
+    "clinical_use": false
+  },
+  {
+    "id": "LIFE-CVH",
+    "title": "Cardiovascular Health and Life Expectancy among Adults in the United States",
+    "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10165723/"
+    ],
+    "kind": "study",
+    "tags": [
+      "cardiovascular",
+      "mortality"
+    ],
+    "note": "NHANES 2005–2018, 23003 participants age 20–79, linked mortality through 2019; investigate Life's Essential 8 as a construct-specific index, never universal health score.",
+    "rights": "pending",
+    "status": "abstract_checked",
+    "origin": "targeted primary-source followup",
+    "reviewed_on": "2026-12-11",
+    "clinical_use": false
+  },
+  {
+    "id": "EX-VOLUME-INTENSITY",
+    "title": "Physical Activity Volume, Intensity, and Mortality: Harmonized Meta-Analysis of Prospective Cohort Studies",
+    "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/39089430/"
+    ],
+    "kind": "study",
+    "tags": [
+      "exercise",
+      "mortality"
+    ],
+    "note": "Distinguish activity volume and intensity; device cohorts; joint associations, not causal individual dose.",
+    "rights": "pending",
+    "status": "abstract_checked",
+    "origin": "targeted primary-source followup",
+    "reviewed_on": "2026-12-11",
+    "clinical_use": false
+  },
+  {
+    "id": "INDEC-TABLE-PDF",
+    "title": "Tablas abreviadas de mortalidad, por sexo y edad. Total del país y jurisdicciones. Año 2019",
+    "urls": [
+      "https://biblioteca.indec.gob.ar/bases/minde/4si20_41.pdf",
+      "https://www.indec.gob.ar/ftp/cuadros/publicaciones/tablas_mortalidad_2019.pdf"
+    ],
+    "kind": "dataset",
+    "tags": [
+      "population",
+      "Argentina",
+      "mortality"
+    ],
+    "note": "INDEC Análisis Demográfico 41, October 2025, ISBN 978-950-896-705-3; period 2019, 25 jurisdictions including national total. National tables printed pp. 9–10; 100+ open interval; CSV for 2019–2022 described, direct link not resolved. Selected national columns transcribed from displayed pages.",
+    "rights": "Attribution INDEC; specific redistribution conditions still to check before commercial distribution",
+    "status": "tables_inspected",
+    "origin": "targeted primary-source followup",
+    "reviewed_on": "2026-12-11",
+    "clinical_use": false
+  },
+  {
+    "id": "NHANES-LMF-DIRECT",
+    "title": "CDC public-use linked mortality files download directory",
+    "urls": [
+      "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/datalinkage/linked_mortality/",
+      "https://www.cdc.gov/nchs/linked-data/mortality-files/"
+    ],
+    "kind": "dataset",
+    "tags": [
+      "mortality",
+      "biomarkers"
+    ],
+    "note": "2019 linked follow-up files for NHANES 1999–2018, fixed-width records, official documentation and eligibility. No files downloaded or linked.",
+    "rights": "Public-use terms and restrictions to review; no reidentification",
+    "status": "landing_checked",
+    "origin": "targeted primary-source followup",
+    "reviewed_on": "2026-12-11",
     "clinical_use": false
   }
 ]

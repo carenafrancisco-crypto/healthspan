@@ -9,7 +9,12 @@
       "AUD-S01",
       "LIFE-LI-2018",
       "INDEC-2019",
-      "NHANES-LMF"
+      "NHANES-LMF",
+      "LIFE-RISK12-2015",
+      "LIFE-JOINT-META",
+      "INDEC-TABLE-PDF",
+      "LIFE-CVH",
+      "NHANES-LMF-DIRECT"
     ],
     "status": "open",
     "next": "PICO/PECO específico, búsqueda sistemática, extracción y revisión; no inferir efecto combinado de catálogo."
@@ -39,7 +44,8 @@
       "EX-MOMMA",
       "EX-JOINT",
       "EX-SED-JOINT",
-      "EX-RUCK"
+      "EX-RUCK",
+      "EX-VOLUME-INTENSITY"
     ],
     "status": "open",
     "next": "PICO/PECO específico, búsqueda sistemática, extracción y revisión; no inferir efecto combinado de catálogo."
@@ -181,7 +187,8 @@
       "AUD-S24",
       "AUD-S26",
       "GATEWAY",
-      "GBD-2023"
+      "GBD-2023",
+      "LIFE-SDOH"
     ],
     "status": "open",
     "next": "PICO/PECO específico, búsqueda sistemática, extracción y revisión; no inferir efecto combinado de catálogo."
@@ -195,7 +202,8 @@
       "AUD-S33",
       "AUD-S34",
       "AUD-S35",
-      "GBD-2023"
+      "GBD-2023",
+      "LIFE-RISK12-2015"
     ],
     "status": "open",
     "next": "PICO/PECO específico, búsqueda sistemática, extracción y revisión; no inferir efecto combinado de catálogo."

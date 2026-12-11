@@ -38,3 +38,10 @@ Revisión externa recibida; decisiones y aprobación G0 pendientes. No autoriza 
 - [Propuesta matemática](docs/LONGEVIDAD_METODO.md)
 
 Investigación inicial registrada; no se ha aprobado ningún cálculo clínico.
+
+## Avance científico y controles de investigación
+- [Avance 11/12/2026](docs/AVANCE_CIENTIFICO_2026-12-11.md)
+- [Tabla argentina 2019 (subconjunto transcrito)](research/data/indec_2019_national.json)
+- [Contrato y controles de catálogo](research/CONTRATO.md)
+
+Sin modelos clínicos habilitados; los controles de catálogo no validan pronósticos.

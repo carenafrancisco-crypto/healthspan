@@ -67,5 +67,17 @@
     ],
     "next": "Meta no altera estimaciones; prohibido score universal.",
     "created_on": "2026-12-11"
+  },
+  {
+    "id": "IDEA-07",
+    "title": "Causa específica, distribución de riesgos y mediación según modelo de 2015",
+    "status": "hypothesis",
+    "source_ids": [
+      "LIFE-RISK12-2015",
+      "GBD-2023",
+      "INDEC-TABLE-PDF"
+    ],
+    "next": "Revisar suplemento, descomposición de mortalidad, supuesto de riesgos relativos constantes y sensibilidad; no reutilizar coeficientes sin admisión.",
+    "created_on": "2026-12-11"
   }
 ]

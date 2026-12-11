@@ -97,5 +97,17 @@
     "downloaded": false,
     "rights_status": "pending",
     "clinical_use": false
+  },
+  {
+    "id": "DS-10",
+    "source_id": "INDEC-TABLE-PDF",
+    "geography": "Argentina national",
+    "type": "period_life_table_subset",
+    "access_notes": "Transcribed selected public aggregate columns from printed pages 9–10; independent comparison to official CSV pending",
+    "use": "demographic reference only",
+    "downloaded": false,
+    "local_path": "research/data/indec_2019_national.json",
+    "rights_status": "attribution; confirm redistribution terms",
+    "clinical_use": false
   }
 ]
