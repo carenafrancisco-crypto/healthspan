@@ -1,0 +1,82 @@
+[
+  {
+    "id": "Q-MORTALITY",
+    "topic": "T01",
+    "query": "TITLE_ABS:(\"life expectancy\" OR \"all-cause mortality\") AND TITLE_ABS:(\"risk prediction\" OR \"life table\" OR multivariable OR microsimulation)"
+  },
+  {
+    "id": "Q-CVD",
+    "topic": "T02",
+    "query": "TITLE_ABS:(\"cardiovascular risk\" OR \"cardiovascular disease\") AND TITLE_ABS:(prediction OR calibration OR validation)"
+  },
+  {
+    "id": "Q-EXERCISE",
+    "topic": "T03",
+    "query": "TITLE_ABS:(\"physical activity\" OR \"resistance training\" OR sedentary) AND TITLE_ABS:(mortality OR \"dose-response\" OR \"isotemporal substitution\")"
+  },
+  {
+    "id": "Q-AUTONOMY",
+    "topic": "T04",
+    "query": "TITLE_ABS:(frailty OR disability OR independence) AND TITLE_ABS:(\"life expectancy\" OR \"multi-state\" OR multistate)"
+  },
+  {
+    "id": "Q-METABOLIC",
+    "topic": "T05",
+    "query": "TITLE_ABS:(adiposity OR insulin OR HbA1c OR \"visceral fat\") AND TITLE_ABS:(mortality OR disability OR \"dose-response\")"
+  },
+  {
+    "id": "Q-SLEEP",
+    "topic": "T06",
+    "query": "TITLE_ABS:(sleep OR \"sleep regularity\") AND TITLE_ABS:(mortality OR cognition OR \"dose-response\")"
+  },
+  {
+    "id": "Q-COGNITION",
+    "topic": "T07",
+    "query": "TITLE_ABS:(cognition OR dementia OR memory) AND TITLE_ABS:(\"risk prediction\" OR \"multidomain intervention\" OR \"competing risk\")"
+  },
+  {
+    "id": "Q-MEDITATION",
+    "topic": "T08",
+    "query": "TITLE_ABS:(meditation OR mindfulness OR \"open monitoring\") AND TITLE_ABS:(attention OR EEG OR cognition OR theta)"
+  },
+  {
+    "id": "Q-SOCIAL",
+    "topic": "T09",
+    "query": "TITLE_ABS:(\"social support\" OR loneliness OR isolation) AND TITLE_ABS:(mortality OR disability OR cognition)"
+  },
+  {
+    "id": "Q-IMMUNE",
+    "topic": "T10",
+    "query": "TITLE_ABS:(exercise OR meditation OR sleep) AND TITLE_ABS:(immunity OR inflammation OR infection)"
+  },
+  {
+    "id": "Q-SEXUAL",
+    "topic": "T11",
+    "query": "TITLE_ABS:(\"sexual function\" OR libido OR endocrine) AND TITLE_ABS:(aging OR longitudinal OR intervention)"
+  },
+  {
+    "id": "Q-TEMPERATURE",
+    "topic": "T12",
+    "query": "TITLE_ABS:(sauna OR \"cold water immersion\") AND TITLE_ABS:(mortality OR cardiovascular OR recovery OR hypertrophy)"
+  },
+  {
+    "id": "Q-NUTRITION",
+    "topic": "T13",
+    "query": "TITLE_ABS:(diet OR smoking OR alcohol) AND TITLE_ABS:(\"life expectancy\" OR mortality OR cessation)"
+  },
+  {
+    "id": "Q-ARG",
+    "topic": "T14",
+    "query": "TITLE_ABS:(Argentina OR \"Latin America\") AND TITLE_ABS:(mortality OR \"risk prediction\" OR \"life expectancy\")"
+  },
+  {
+    "id": "Q-METHOD",
+    "topic": "T15",
+    "query": "TITLE_ABS:(\"causal inference\" OR mediation OR \"compositional data\") AND TITLE_ABS:(mortality OR \"physical activity\" OR \"risk factors\")"
+  },
+  {
+    "id": "Q-PRODUCT",
+    "topic": "T16",
+    "query": "TITLE_ABS:(\"risk communication\" OR \"decision aid\") AND TITLE_ABS:(prevention OR cardiovascular OR prognosis)"
+  }
+]

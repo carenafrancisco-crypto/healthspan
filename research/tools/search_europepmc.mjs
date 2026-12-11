@@ -1,0 +1,7 @@
+import {readFileSync,writeFileSync} from 'node:fs';
+import {retrieve,stageRecords} from './ingestion.mjs';
+const root=new URL('../',import.meta.url);const sources=JSON.parse(readFileSync(new URL('sources.json',root),'utf8'));const queries=JSON.parse(readFileSync(new URL('queries.json',root),'utf8'));const [id,from,to,output,max='100']=process.argv.slice(2);const q=queries.find(x=>x.id===id);const validDate=s=>/^\d{4}-\d{2}-\d{2}$/.test(s??'')&&Number.isFinite(Date.parse(s))&&new Date(s).toISOString().slice(0,10)===s;
+if(!q||!validDate(from)||!validDate(to)||from>to||!output)throw Error('Usage: node research/tools/search_europepmc.mjs QUERY_ID YYYY-MM-DD YYYY-MM-DD output.json [limit]');
+const query='('+q.query+') AND FIRST_PDATE:['+from+' TO '+to+']';
+const fetcher=async url=>{const response=await fetch(url,{signal:AbortSignal.timeout(30000),headers:{Accept:'application/json'}});if(!response.ok)throw Error('Europe PMC HTTP '+response.status);const json=await response.json();await new Promise(r=>setTimeout(r,400));return json;};
+const result=await retrieve(query,fetcher,Number(max));const staged=stageRecords(sources,result.records,id);writeFileSync(output,JSON.stringify({api:'Europe PMC REST',query_id:id,query,from,to,retrieved_at:new Date().toISOString(),hit_count:result.hitCount,pages:result.pages,truncated:result.truncated,...staged},null,2)+'\n',{flag:'wx'});console.log('Staged '+staged.pending.length+' records; catalog unchanged');

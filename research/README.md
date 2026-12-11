@@ -24,3 +24,6 @@ Fichas de reproducción en model_reproduction.json (3 candidatos, ninguno reprod
 
 ## Iteración 02 — ciencia
 14 coeficientes publicados en parameters/, predictor lineal codificado y pruebas en tools/. Diez nuevas estimaciones de ejercicio, pendientes de revisión. No interpretar como efectos causales.
+
+## Ingestión bibliográfica
+16 consultas por área, importador de metadatos con paginación, deduplicación y staging. Ver INGESTION.md. No se ha ejecutado búsqueda real desde CLI ni configurado cron.

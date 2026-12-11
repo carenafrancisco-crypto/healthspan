@@ -58,3 +58,9 @@ Prototipo sintético autorizado para revisión, no desplegado ni habilitado para
 - [Parámetros publicados de LIFE-2024](research/parameters/life2024_table2.json)
 
 Investigación, sin predicción clínica autorizada.
+
+## Automatización de investigación
+- [Importador de metadatos y pruebas](research/INGESTION.md)
+- [Consultas por las 16 áreas](research/queries.json)
+
+Importador manual con API simulada probada, sin cron ni admisión automática de resultados.
